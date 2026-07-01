@@ -1,0 +1,894 @@
+﻿<frame id="306:1469" name="pg 8" x="-1960" y="0" width="1920" height="15613">
+  <text id="306:1470" name="Grow your buisness on WhatsApp" x="504" y="242" width="971" height="242" />
+  <rounded-rectangle id="306:1471" name="Rectangle 3" x="0" y="0" width="1920" height="124" />
+  <ellipse id="306:1472" name="Ellipse 89" x="808" y="442" width="20" height="20" hidden="true" />
+  <frame id="306:1473" name="CTA" x="621" y="738" width="324" height="76">
+    <rounded-rectangle id="306:1474" name="Rectangle 1" x="621" y="738" width="324" height="76" />
+    <rounded-rectangle id="306:1475" name="Rectangle 2" x="623" y="740" width="320" height="72" />
+    <text id="306:1476" name="Book a Demo" x="719" y="764" width="128" height="24" />
+  </frame>
+  <frame id="306:1477" name="CTA 2" x="1035" y="738" width="324" height="76">
+    <rounded-rectangle id="306:1478" name="Rectangle 1" x="1035" y="738" width="324" height="76" />
+    <rounded-rectangle id="306:1479" name="Rectangle 2" x="1037" y="740" width="320" height="72" />
+    <text id="306:1480" name="Request a Quote" x="1116" y="764" width="162" height="24" />
+  </frame>
+  <text id="306:1481" name="The complete platform for WhatsApp Business API. Automate marketing campaigns, accelerate sales pipelines, and deliver exceptional 24/7 customer support—all from one unified, AI-powered workspace designed for modern businesses." x="615" y="544" width="750" height="150" />
+  <text id="306:1482" name="TRUSTED BY 10.000+ BUSINESSES" x="654" y="974" width="750" height="30" />
+  <ellipse id="306:1483" name="Ellipse 90" x="0" y="468" width="10" height="200" />
+  <ellipse id="306:1484" name="Ellipse 91" x="1910" y="468" width="10" height="200" />
+  <text id="306:1485" name="Product" x="568" y="50" width="76" height="24" />
+  <text id="306:1486" name="Features" x="689" y="50" width="84" height="24" />
+  <text id="306:1487" name="Integrations" x="818" y="50" width="115" height="24" />
+  <text id="306:1488" name="Resources" x="978" y="50" width="101" height="24" />
+  <text id="306:1489" name="Blog" x="1124" y="50" width="43" height="24" />
+  <text id="306:1490" name="Pricing" x="1212" y="50" width="67" height="24" />
+  <text id="306:1491" name="Sign in" x="1742" y="51" width="58" height="22" />
+  <rounded-rectangle id="306:1492" name="image 7" x="120" y="18" width="160" height="88" />
+  <frame id="306:1493" name="Group 1" x="1656" y="51" width="58" height="22">
+    <text id="306:1494" name="Eng" x="1681" y="51" width="33" height="22" />
+    <rounded-rectangle id="306:1495" name="image 8" x="1656" y="53" width="20" height="20" />
+  </frame>
+  <line id="306:1496" name="Line 1" x="245" y="937" width="1414.0428466796875" height="0" />
+  <rounded-rectangle id="306:1497" name="image 7" x="1706.6044921875" y="1048" width="73.64771270751953" height="75" />
+  <ellipse id="306:1498" name="Ellipse 93" x="1780" y="1027" width="10" height="10" />
+  <rounded-rectangle id="306:1499" name="image 9" x="448" y="1069.23046875" width="203.0756072998047" height="53.89313888549805" />
+  <rounded-rectangle id="306:1500" name="image 10" x="751.2099609375" y="1069.23046875" width="140.59080505371094" height="53.89313888549805" />
+  <rounded-rectangle id="306:1501" name="image 11" x="1016.193359375" y="1062.280029296875" width="185.1162872314453" height="57.01581573486328" />
+  <rounded-rectangle id="306:1502" name="image 12" x="1351.548828125" y="1053" width="129.4508056640625" height="66.34353637695312" />
+  <frame id="306:1503" name="pg 9" x="0" y="1134" width="1920" height="2623">
+    <text id="306:1504" name="WhatsApp at the core. Conversations everywhere." x="286" y="117" width="1349" height="220" />
+    <frame id="306:1505" name="CTA" x="739" y="567" width="408" height="76">
+      <rounded-rectangle id="306:1506" name="Rectangle 1" x="739" y="567" width="408" height="76" />
+      <rounded-rectangle id="306:1507" name="Rectangle 2" x="742" y="569" width="402" height="72" />
+      <text id="306:1508" name="Learn more about Intergration" x="797" y="593" width="292" height="24" />
+    </frame>
+    <text id="306:1509" name="Start with WhatsApp and seamlessly extend to every channel your customers love. Centralize your communications by managing website chat, Instagram DMs, Facebook Messenger, SMS, and voice calls from one powerful, unified inbox. Never miss a message again." x="403" y="382" width="1114" height="120" />
+    <ellipse id="306:1510" name="Ellipse 91" x="1884" y="207" width="10" height="200" />
+    <ellipse id="306:1511" name="Ellipse 92" x="370.384765625" y="2188.615478515625" width="1181.230712890625" height="1181.230712890625" />
+    <ellipse id="306:1512" name="Ellipse 94" x="263" y="900" width="1396" height="1396" />
+    <ellipse id="306:1513" name="Ellipse 97" x="544" y="1208" width="840" height="840" />
+    <ellipse id="306:1514" name="Ellipse 96" x="674" y="1338" width="580" height="580" />
+    <ellipse id="306:1515" name="Ellipse 95" x="804" y="1468" width="320" height="320" />
+    <rounded-rectangle id="306:1516" name="image 13" x="896" y="1534" width="136" height="187" />
+    <vector id="306:1517" name="Line 2" x="475" y="1728.633544921875" width="333.4066140651703" height="66.63351833820343" />
+    <vector id="306:1518" name="Line 3" x="564" y="1324" width="267.22585916519165" height="210.21499514579773" />
+    <vector id="306:1519" name="Line 6" x="1447.1796875" y="1726.6416015625" width="334.17964458465576" height="62.64154374599457" />
+    <vector id="306:1520" name="Line 7" x="742" y="2068.68212890625" width="146.78562700748444" height="306.6822123527527" />
+    <vector id="306:1521" name="Line 8" x="1216.787109375" y="2053.26318359375" width="196.7869210243225" height="277.2632384300232" />
+    <vector id="306:1522" name="Line 4" x="964" y="1128" width="0" height="340" />
+    <vector id="306:1523" name="Line 5" x="1363.2255859375" y="1326" width="267.22585916519165" height="210.21499514579773" />
+    <rounded-rectangle id="306:1524" name="image 16" x="335" y="1724" width="95" height="102" />
+    <rounded-rectangle id="306:1525" name="image 17" x="897" y="985" width="126" height="88" />
+    <rounded-rectangle id="306:1526" name="image 19" x="1227" y="2080" width="87" height="87" />
+    <rounded-rectangle id="306:1527" name="image 18" x="664" y="2110" width="90" height="90" />
+    <vector id="306:1528" name="image 20" x="1352" y="1247" width="181" height="102" />
+    <rounded-rectangle id="306:1529" name="image 21" x="1479" y="1688" width="104" height="100" />
+    <rounded-rectangle id="306:1530" name="image 22" x="464" y="1232" width="80" height="80" />
+  </frame>
+  <frame id="306:696" name="pg 3" x="0" y="3637" width="1920" height="1480">
+    <frame id="306:697" name="Group 3" x="1246" y="495" width="426" height="426">
+      <ellipse id="306:698" name="Ellipse 98" x="1246" y="708" width="426" height="108" />
+      <ellipse id="306:699" name="Ellipse 99" x="1490" y="495" width="68" height="426" />
+    </frame>
+    <frame id="306:700" name="Group 5" x="1071" y="266" width="361" height="354">
+      <ellipse id="306:701" name="Ellipse 98" x="1071" y="443" width="361" height="89.74647521972656" />
+      <ellipse id="306:702" name="Ellipse 99" x="1277.7699584960938" y="266" width="57.624412536621094" height="354" />
+    </frame>
+    <text id="306:703" name="10X your performance with Whatsapp Connect AI." x="120" y="381" width="812" height="146" />
+    <ellipse id="306:704" name="Ellipse 92" x="120.15856170654297" y="1170.034912109375" width="176.15855967865514" height="103.2455658748404" />
+    <ellipse id="306:705" name="Ellipse 89" x="808" y="442" width="20" height="20" hidden="true" />
+    <text id="306:706" name="Let our advanced AI handle the repetitive work for you. By automating routine inquiries and lead qualification, your teams are free to focus on driving meaningful, high-value conversations that build lasting relationships and accelerate revenue growth." x="120" y="626" width="691" height="200" />
+    <ellipse id="306:707" name="Ellipse 90" x="0" y="468" width="10" height="200" />
+    <frame id="306:708" name="Group 15" x="1401.021484375" y="16" width="567.6339058279991" height="762.6559121161699">
+      <rounded-rectangle id="306:709" name="Rectangle 7" x="1401.021484375" y="16.000000000000014" width="567.6339058279991" height="762.6559121161699" />
+      <text id="306:710" name="60%" x="1561.5511163175106" y="70.94759239256382" width="139.55677948892117" height="91.84753331542015" />
+      <text id="306:711" name="Queries answered instantly" x="1487.695264235139" y="143.59959410130978" width="257.6701457500458" height="62.64813946187496" />
+      <frame id="306:712" name="Group 14" x="1537.9872742593288" y="204.92425364255905" width="278.7017518752147" height="93.87600062530328">
+        <frame id="306:713" name="Group 4" x="1537.846904116741" y="205.84034697593134" width="278.35302224718885" height="92.0438141398945">
+          <rounded-rectangle id="306:714" name="Rectangle 4" x="1537.8470471970095" y="205.84036840398906" width="278.35302224718885" height="92.0438141398945" />
+        </frame>
+        <text id="306:715" name="How do I reset my password?" x="1556.2178522221138" y="225.32638639825336" width="225.10019269524128" height="50.79476034060099" />
+      </frame>
+      <frame id="306:716" name="Group 12" x="1510.9644714123333" y="381.28233863685455" width="278.7017518752147" height="93.87600062530328">
+        <frame id="306:717" name="Group 11" x="1510.8241012697454" y="382.1984319702268" width="278.35302224718885" height="92.0438141398945">
+          <rounded-rectangle id="306:718" name="Rectangle 4" x="1510.824244350014" y="382.1984533982845" width="278.35302224718885" height="92.0438141398945" />
+        </frame>
+        <text id="306:719" name="Thanks! That worked perfectly." x="1529.1950493751183" y="401.68447139254886" width="239.24285396653067" height="52.828976141039675" />
+      </frame>
+      <frame id="306:720" name="Group 8" x="1388.4260958433151" y="434.9252440482378" width="377.07502810657024" height="155.2688836157322">
+        <rounded-rectangle id="306:721" name="Rectangle 9" x="1388.4260958433151" y="434.9252440482378" width="377.07502810657024" height="155.2688836157322" />
+        <text id="306:722" name="5.4" x="1631.1791131869434" y="505.34727165358345" width="78.35970690846443" height="64.13063348829746" />
+        <text id="306:723" name="CSAT" x="1646.5697325466542" y="487.0000112405737" width="56.023587465286255" height="31.750462219119072" />
+        <text id="306:724" name="Ticket Solved" x="1418.9249129384166" y="458.0000120359945" width="135.1006691455841" height="43.86719839274883" />
+        <text id="306:725" name="Automated by AI Agent" x="1414.8780380185945" y="486.86720049324805" width="178.8242315798998" height="45.74054488539696" />
+      </frame>
+      <frame id="306:726" name="Group 13" x="1404.3592606311668" y="258.3143017702532" width="255.8428416844946" height="121.63782131556718">
+        <rounded-rectangle id="306:727" name="Rectangle 8" x="1403.9913417971813" y="260.7154391120155" width="254.21592072265605" height="116.83554174636993" />
+        <text id="306:728" name="To reset your password, click &#39;Forgot password&#39; on the login page." x="1420.8139531652273" y="275.8892980513583" width="216.22527449606787" height="87.39904331861499" />
+      </frame>
+      <text id="306:729" name="AI Support Agent" x="1478.0732236802578" y="576.1321599334478" width="168.7084288597107" height="49.01681126654148" />
+      <frame id="306:730" name="CTA" x="1407.8682914652572" y="651.3666760799869" width="249.93875591481833" height="79.44772535871562">
+        <rounded-rectangle id="306:731" name="Rectangle 2" x="1407.8682868430892" y="651.3667062454996" width="249.93875591481833" height="79.44772535871562" />
+        <text id="306:732" name="Build Agent" x="1439.9981385653691" y="667.2318616066085" width="179.00975989297808" height="41.145905242910885" />
+      </frame>
+      <text id="306:733" name="Train your AI support agent in minutes, and let it deflect up to 60% of customer queries." x="1363.0527007728815" y="593.9164117276669" width="363.5792442858219" height="92.38984498381615" />
+    </frame>
+    <frame id="306:734" name="Group 16" x="855" y="466.93408203125" width="557.0737282037735" height="756.5486270040274">
+      <rounded-rectangle id="306:735" name="Rectangle 6" x="855" y="466.93408203125" width="557.0737282037735" height="756.5486270040274" />
+      <text id="306:736" name="24/7" x="1026.7707689404488" y="475.8673164099455" width="143.60618115961552" height="90.5270235389471" />
+      <text id="306:737" name="Qualify &amp; convert leads" x="993.501310646534" y="565.1653738617897" width="220.23656541109085" height="53.29405353963375" />
+      <frame id="306:738" name="Group 9" x="945.5255514437895" y="635.2754428378285" width="282.9755816709803" height="126.27218467511739">
+        <rounded-rectangle id="306:739" name="Rectangle 4" x="945.5256934142758" y="635.2754149899405" width="282.9755816709803" height="126.27218467511739" />
+        <vector id="306:740" name="Rectangle 5" x="945.5256934142758" y="635.2754149899405" width="282.9755816709803" height="126.27218467511739" />
+      </frame>
+      <text id="306:741" name="Hey, we&#39;re evaluating your product for a 20-member team." x="967.745113070846" y="646.7777277856767" width="257.79280341821504" height="87.84554631874016" />
+      <rounded-rectangle id="306:742" name="Rectangle 9" x="1073.8048059772818" y="668.136360194887" width="254.19575494620153" height="124.54283276751357" />
+      <frame id="306:743" name="Group 10" x="960.4981340601344" y="864.1943018029451" width="376.272331610322" height="149.40173855423927">
+        <rounded-rectangle id="306:744" name="Rectangle 9" x="960.4981340601344" y="864.1943018029451" width="376.272331610322" height="149.40173855423927" />
+        <text id="306:745" name="92" x="1238.4276036008496" y="859.6988286565065" width="64.74809369444847" height="61.323631912469864" />
+        <text id="306:746" name="Score" x="1236.8579943909544" y="840.7373855750084" width="58.72346341609955" height="31.32776916027069" />
+        <text id="306:747" name="Alex Johnson" x="995.0837803616423" y="873.6194309036255" width="135.02106374502182" height="41.704480186104774" />
+        <text id="306:748" name="Nova Tech Inc." x="998.318079902162" y="897.4005011360168" width="114.52969281375408" height="34.05484093725681" />
+        <frame id="306:749" name="Group 6" x="1096.4071354105372" y="906.26261735363" width="93.85601884126663" height="32.2157067656517">
+          <rounded-rectangle id="306:750" name="Rectangle 11" x="1096.4071354105372" y="906.26261735363" width="93.85601884126663" height="32.2157067656517" />
+          <text id="306:751" name="Demo Scheduled" x="1101.9005749657053" y="909.5523166547537" width="82.86913973093033" height="22.941058546304703" />
+        </frame>
+        <frame id="306:752" name="Group 7" x="1001.2828544809718" y="919.1998155157089" width="86.91987335681915" height="31.272369399666786">
+          <rounded-rectangle id="306:753" name="Rectangle 10" x="1001.2828544809718" y="919.1998155157089" width="86.91987335681915" height="31.272369399666786" />
+          <text id="306:754" name="Intent Detected" x="1006.7762940361399" y="922.4895148168325" width="75.93299424648285" height="21.997721180319786" />
+        </frame>
+      </frame>
+      <text id="306:755" name="Inbound Intelligence Agent" x="1032.8523404151201" y="980.6524313241243" width="261.8534383177757" height="58.95407773554325" />
+      <frame id="306:756" name="CTA" x="1049.752005963821" y="1076.4329102963457" width="249.82167311433068" height="75.4378601600256">
+        <rounded-rectangle id="306:757" name="Rectangle 2" x="1049.7520100764455" y="1076.4329405355402" width="249.82167311433068" height="75.4378601600256" />
+        <text id="306:758" name="Build Agent" x="1085.0600495487452" y="1082.546273097396" width="179.20447988750766" height="38.19281162531388" />
+      </frame>
+      <text id="306:759" name="Hi there! Thanks for considering us. May I ask what key features are most important for your team?" x="1091.1863671856127" y="682.4363865235682" width="217.45309895769697" height="99.63945606436027" />
+      <text id="306:760" name="Build agents that qualify leads, uncover intent, and close sales on chat – all in no time." x="988.3421964496374" y="1016.982130676508" width="363.8187836110592" height="86.43737927079201" />
+    </frame>
+    <star id="306:761" name="Star 1" x="1698.90478515625" y="526" width="33.345372501033694" height="35.68574997054748" />
+  </frame>
+  <frame id="306:762" name="pg 4" x="-14" y="5117" width="1920" height="4490">
+    <ellipse id="306:763" name="Ellipse 89" x="808" y="442" width="20" height="20" hidden="true" />
+    <ellipse id="306:764" name="Ellipse 90" x="0" y="468" width="10" height="200" />
+    <frame id="306:765" name="Group 1000003099" x="120" y="76" width="1676.227783203125" height="1303.0001220703125">
+      <frame id="306:766" name="Group 1000003093" x="120" y="76" width="1676.227783203125" height="1252.7584228515625">
+        <frame id="306:767" name="Group 1000003070" x="965.75146484375" y="76" width="830.476318359375" height="895.6162109375">
+          <rounded-rectangle id="306:768" name="Rectangle 6072" x="965.9807434082031" y="76" width="426.208984375" height="736.6270141601562" />
+          <rounded-rectangle id="306:769" name="Rectangle 6074" x="1411.9006652832031" y="444.31317138671875" width="384.3271484375" height="354.76348876953125" />
+          <rounded-rectangle id="306:770" name="Rectangle 6078" x="1411.9006652832031" y="76" width="384.3271484375" height="354.76348876953125" />
+          <rounded-rectangle id="306:771" name="Rectangle 6090" x="1411.9006652832031" y="76" width="384.3271484375" height="354.76348876953125" />
+          <rounded-rectangle id="306:772" name="Rectangle 6077" x="965.9807434082031" y="833.5676879882812" width="841.33154296875" height="495.1907653808594" hidden="true" />
+          <rounded-rectangle id="306:773" name="Rectangle 6091" x="1373.6741027832031" y="486.9122314453125" width="407.921630859375" height="261.97900390625" />
+          <rounded-rectangle id="306:774" name="Rectangle 6083" x="1191.4045715332031" y="300.19073486328125" width="179.84539794921875" height="262.377197265625" />
+          <rounded-rectangle id="306:775" name="Rectangle 6092" x="1188.2541809082031" y="507.8467102050781" width="222.50271606445312" height="72.97132110595703" />
+          <text id="306:776" name="Automatically nudge customers who abandoned carts with personalized offers." x="1072.2170715332031" y="610.1259765625" width="277.5303039550781" height="96" />
+          <vector id="306:777" name="Vector" x="1532.17578125" y="971.6162109375" width="13.549994468688965" height="40.20866012573242" />
+          <text id="306:778" name="Retarget &amp; Recover" x="998.0491027832031" y="525.1921997070312" width="120.2232437133789" height="38" />
+        </frame>
+        <frame id="306:779" name="Group 1000003069" x="120" y="76" width="1618.081298828125" height="1252.7584228515625">
+          <rounded-rectangle id="306:780" name="Rectangle 6079" x="120" y="457.8632507324219" width="426.208984375" height="870.8952026367188" />
+          <rounded-rectangle id="306:781" name="Rectangle 6150" x="565.91796875" y="457.8632507324219" width="384.3271484375" height="421.2817077636719" />
+          <rounded-rectangle id="306:782" name="Rectangle 6081" x="565.91796875" y="907.4767456054688" width="384.3271484375" height="421.2817077636719" />
+          <rounded-rectangle id="306:783" name="Rectangle 6076" x="120.279296875" y="76" width="830.1983642578125" height="361.865966796875" />
+          <text id="306:784" name="Turn conversations into revenue across your entire customer journey" x="174.70703125" y="166.31704711914062" width="633.4149780273438" height="180" />
+          <text id="306:785" name="Retarget &amp; Recover: Automatically nudge customers who abandoned carts with personalized offers." x="1462.943603515625" y="147.90390014648438" width="275.1377868652344" height="239" />
+          <frame id="306:786" name="Frame 3" x="1445.7264404296875" y="460.5948486328125" width="253.60525512695312" height="317.60467529296875">
+            <frame id="306:787" name="Frame 4" x="0" y="0" width="253.60525512695312" height="317.60467529296875">
+              <frame id="306:788" name="Frame 2" x="0" y="0" width="218.3158416748047" height="235.66148376464844">
+                <frame id="306:789" name="Group 1000003078" x="0" y="0" width="122.01761627197266" height="71.77507019042969">
+                  <rounded-rectangle id="306:790" name="Rectangle 6094" x="122.01728057861328" y="0.000003152858425892191" width="122.01761627197266" height="71.77507019042969" />
+                  <text id="306:791" name="Click" x="17.943172454833984" y="20.335905075073242" width="70" height="36" />
+                </frame>
+                <frame id="306:792" name="Group 1000003076" x="0" y="81.94320678710938" width="184.82081604003906" height="71.77507019042969">
+                  <frame id="306:793" name="Group 1000003074" x="0.0002648872323334217" y="81.94322666540211" width="184.82081604003906" height="71.77507019042969" />
+                  <text id="306:796" name="Connect" x="16.746543884277344" y="103.47574234008789" width="121" height="36" />
+                </frame>
+                <frame id="306:797" name="Group 1000003077" x="0" y="163.88641357421875" width="218.3158416748047" height="71.77507019042969">
+                  <frame id="306:798" name="Group 1000003075" x="-0.0004370170645415783" y="163.886390532125" width="218.3158416748047" height="71.77507019042969" />
+                  <text id="306:801" name="Convert" x="16.7475643157959" y="185.41884422302246" width="114" height="36" />
+                </frame>
+              </frame>
+              <frame id="306:802" name="Group 1000003073" x="-0.0001776177086867392" y="245.82965087890625" width="253.60525512695312" height="71.77507019042969">
+                <rounded-rectangle id="306:803" name="Rectangle 6091" x="253.60487914498663" y="245.82964456224727" width="253.60525512695312" height="71.77507019042969" />
+                <vector id="306:804" name="Vector" x="219.64795470651006" y="273.9414520263672" width="15.654761293498666" height="22.244742278742706" />
+                <text id="306:805" name="Repeat" x="19.73776984628057" y="263.7733154296875" width="100" height="36" />
+              </frame>
+            </frame>
+          </frame>
+          <text id="306:806" name="Food" x="282.6033172607422" y="1247.45849609375" width="37" height="22" />
+          <text id="306:807" name="Fitness" x="431.650390625" y="1247.45849609375" width="52" height="22" />
+          <text id="306:808" name="Popular Transfers" x="143.40625" y="481.2680969238281" width="231" height="124" />
+          <text id="306:809" name="Analyze &amp; Optimize" x="584.3982543945312" y="922.2589721679688" width="246" height="120" />
+          <ellipse id="306:810" name="Ellipse 2737" x="136.013671875" y="617.9996337890625" width="274.6953430175781" height="274.6953430175781" />
+          <ellipse id="306:811" name="Ellipse 2738" x="298.61328125" y="858.2041015625" width="224.19081115722656" height="224.19081115722656" />
+          <ellipse id="306:812" name="Ellipse 2739" x="197.60546875" y="1042.9765625" width="163.83177185058594" height="163.83177185058594" />
+          <ellipse id="306:813" name="Ellipse 2740" x="224.705078125" y="901.3173828125" width="68.98180389404297" height="68.98180389404297" />
+          <ellipse id="306:814" name="Ellipse 2741" x="149.5662841796875" y="1050.3681640625" width="48.0408935546875" height="48.0408935546875" />
+          <text id="306:815" name="Lower AD Cost" x="227.9414291381836" y="1147.242919921875" width="108" height="18" />
+          <text id="306:816" name="More Conversations" x="339.791015625" y="1005.4873046875" width="147" height="18" />
+          <text id="306:817" name="Open Rate" x="236.31640625" y="800.9281616210938" width="76" height="18" />
+          <text id="306:818" name="98%" x="202.8203125" y="695.6581420898438" width="163.28829956054688" height="90.31696319580078" />
+          <text id="306:819" name="3X" x="373.8848876953125" y="925.9365234375" width="75" height="89" />
+          <text id="306:820" name="45%" x="227.9414291381836" y="1082.0470581054688" width="103" height="74" />
+          <text id="306:821" name="Text" x="140.943359375" y="1270.86328125" width="0" height="37" />
+          <text id="306:822" name="Track every open, click, and sale to maximize your campaign ROI in real-time." x="588.0119018554688" y="1220.812255859375" width="349.30535888671875" height="75" />
+          <text id="306:823" name="$590.50" x="282.6033172607422" y="1270.86328125" width="101" height="37" />
+          <text id="306:824" name="$129.00" x="431.650390625" y="1270.86328125" width="93" height="37" />
+          <frame id="306:825" name="Group 1000003082" x="617.3204345703125" y="1050.345703125" width="280.85650634765625" height="163.83206176757812">
+            <rounded-rectangle id="306:826" name="Rectangle 6152" x="617.3205570889986" y="1071.286720275879" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:827" name="Rectangle 6160" x="671.5216064453125" y="1071.2867431640625" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:828" name="Rectangle 6168" x="725.7208251953125" y="1051.5777587890625" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:829" name="Rectangle 6176" x="778.6893615722656" y="1050.345674921784" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:830" name="Rectangle 6185" x="874.7716064453125" y="1087.30078125" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:831" name="Rectangle 6153" x="617.3205570889986" y="1104.5459899902344" width="9.854541778564453" height="20.940900802612305" />
+            <rounded-rectangle id="306:832" name="Rectangle 6161" x="671.5216064453125" y="1104.5460205078125" width="9.854541778564453" height="20.940900802612305" />
+            <rounded-rectangle id="306:833" name="Rectangle 6169" x="725.7208251953125" y="1084.8367919921875" width="9.854541778564453" height="20.940900802612305" />
+            <rounded-rectangle id="306:834" name="Rectangle 6177" x="778.6893615722656" y="1083.6049423217773" width="9.854541778564453" height="20.940900802612305" />
+            <rounded-rectangle id="306:835" name="Rectangle 6186" x="874.7716064453125" y="1120.5594482421875" width="9.854541778564453" height="20.940900802612305" />
+            <rounded-rectangle id="306:836" name="Rectangle 6154" x="617.3205570889986" y="1129.1821899414062" width="9.854541778564453" height="45.57725524902344" />
+            <rounded-rectangle id="306:837" name="Rectangle 6162" x="671.5216064453125" y="1129.18212890625" width="9.854541778564453" height="45.57725524902344" />
+            <rounded-rectangle id="306:838" name="Rectangle 6170" x="725.7208251953125" y="1109.4736328125" width="9.854541778564453" height="45.57725524902344" />
+            <rounded-rectangle id="306:839" name="Rectangle 6178" x="778.6893615722656" y="1108.241641998291" width="9.854541778564453" height="45.57725524902344" />
+            <rounded-rectangle id="306:840" name="Rectangle 6187" x="874.7716064453125" y="1145.1956787109375" width="9.854541778564453" height="45.57725524902344" />
+            <rounded-rectangle id="306:841" name="Rectangle 6155" x="630.8712158203125" y="1090.99609375" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:842" name="Rectangle 6163" x="685.0726013183594" y="1090.9958801269531" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:843" name="Rectangle 6171" x="739.2735595703125" y="1071.2867431640625" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:844" name="Rectangle 6188" x="835.3536376953125" y="1108.24169921875" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:845" name="Rectangle 6179" x="792.2403564453125" y="1070.0546875" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:846" name="Rectangle 6189" x="888.3223876953125" y="1107.009765625" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:847" name="Rectangle 6156" x="644.4217758178711" y="1098.3868141174316" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:848" name="Rectangle 6164" x="698.6251220703125" y="1078.677734375" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:849" name="Rectangle 6172" x="752.8206481933594" y="1078.6775302886963" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:850" name="Rectangle 6190" x="848.9044189453125" y="1115.6318359375" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:851" name="Rectangle 6180" x="805.7930908203125" y="1077.4459228515625" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:852" name="Rectangle 6157" x="644.4217758178711" y="1151.354995727539" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:853" name="Rectangle 6165" x="698.6251220703125" y="1131.6461181640625" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:854" name="Rectangle 6173" x="752.8206481933594" y="1131.6460800170898" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:855" name="Rectangle 6191" x="848.9044342041016" y="1184.6141357421875" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:856" name="Rectangle 6181" x="805.7930908203125" y="1130.4139404296875" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:857" name="Rectangle 6158" x="657.9708251953125" y="1098.3868408203125" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:858" name="Rectangle 6166" x="712.1718215942383" y="1078.6775302886963" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:859" name="Rectangle 6174" x="766.3731689453125" y="1078.677734375" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:860" name="Rectangle 6192" x="862.4532470703125" y="1115.6318359375" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:861" name="Rectangle 6182" x="819.3381958007812" y="1113.1686820983887" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:862" name="Rectangle 6159" x="657.9708251953125" y="1168.6005859375" width="9.854541778564453" height="8.622725486755371" />
+            <rounded-rectangle id="306:863" name="Rectangle 6167" x="712.1718215942383" y="1137.8047561645508" width="9.854541778564453" height="8.622725486755371" />
+            <rounded-rectangle id="306:864" name="Rectangle 6175" x="766.3731689453125" y="1137.8048095703125" width="9.854541778564453" height="8.622725486755371" />
+            <rounded-rectangle id="306:865" name="Rectangle 6183" x="819.3381958007812" y="1188.309799194336" width="9.854541778564453" height="8.622725486755371" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="306:866" name="Group 1000003098" x="120" y="76" width="1676.227783203125" height="1252.7584228515625">
+        <frame id="306:867" name="Group 1000003070" x="965.75146484375" y="76" width="830.476318359375" height="895.6162109375">
+          <rounded-rectangle id="306:868" name="Rectangle 6072" x="965.9807434082031" y="76" width="426.208984375" height="736.6270141601562" />
+          <rounded-rectangle id="306:869" name="Rectangle 6074" x="1411.9006652832031" y="444.31317138671875" width="384.3271484375" height="354.76348876953125" />
+          <rounded-rectangle id="306:870" name="Rectangle 6078" x="1411.9006652832031" y="76" width="384.3271484375" height="354.76348876953125" />
+          <rounded-rectangle id="306:871" name="Rectangle 6090" x="1411.9006652832031" y="76" width="384.3271484375" height="354.76348876953125" />
+          <rounded-rectangle id="306:872" name="Rectangle 6077" x="965.9807434082031" y="833.5676879882812" width="841.33154296875" height="495.1907653808594" hidden="true" />
+          <rounded-rectangle id="306:873" name="Rectangle 6091" x="1373.6741027832031" y="486.9122314453125" width="407.921630859375" height="261.97900390625" />
+          <rounded-rectangle id="306:874" name="Rectangle 6083" x="1191.4045715332031" y="300.19073486328125" width="179.84539794921875" height="262.377197265625" />
+          <rounded-rectangle id="306:875" name="Rectangle 6092" x="1188.2541809082031" y="507.8467102050781" width="222.50271606445312" height="72.97132110595703" />
+          <text id="306:876" name="Automatically nudge customers who abandoned carts with personalized offers." x="1072.2170715332031" y="610.1259765625" width="277.5303039550781" height="96" />
+          <vector id="306:877" name="Vector" x="1532.17578125" y="971.6162109375" width="13.549994468688965" height="40.20866012573242" />
+          <text id="306:878" name="Retarget &amp; Recover" x="998.0491027832031" y="525.1921997070312" width="120.2232437133789" height="38" />
+        </frame>
+        <frame id="306:879" name="Group 1000003069" x="120" y="76" width="1618.081298828125" height="1252.7584228515625">
+          <rounded-rectangle id="306:880" name="Rectangle 6079" x="120" y="457.8632507324219" width="426.208984375" height="870.8952026367188" />
+          <rounded-rectangle id="306:881" name="Rectangle 6150" x="565.91796875" y="457.8632507324219" width="384.3271484375" height="421.2817077636719" />
+          <rounded-rectangle id="306:882" name="Rectangle 6081" x="565.91796875" y="907.4767456054688" width="384.3271484375" height="421.2817077636719" />
+          <rounded-rectangle id="306:883" name="Rectangle 6076" x="120.279296875" y="76" width="830.1983642578125" height="361.865966796875" />
+          <text id="306:884" name="Turn conversations into revenue across your entire customer journey" x="174.70703125" y="166.31704711914062" width="633.4149780273438" height="180" />
+          <text id="306:885" name="Retarget &amp; Recover: Automatically nudge customers who abandoned carts with personalized offers." x="1462.943603515625" y="147.90390014648438" width="275.1377868652344" height="239" />
+          <frame id="306:886" name="Frame 3" x="1445.7264404296875" y="460.5948486328125" width="253.60525512695312" height="317.60467529296875">
+            <frame id="306:887" name="Frame 4" x="-0.0001776177086867392" y="0.000003152858425892191" width="253.60525512695312" height="317.60467529296875">
+              <frame id="306:888" name="Frame 2" x="0" y="0" width="218.3158416748047" height="235.66148376464844">
+                <frame id="306:889" name="Group 1000003078" x="-0.482421875" y="0.367523193359375" width="130.53321838378906" height="71.90389251708984">
+                  <rounded-rectangle id="306:890" name="Rectangle 6094" x="130.05078125" y="0.367523193359375" width="130.53321838378906" height="71.90389251708984" />
+                  <text id="306:891" name="Click" x="17.94140625" y="20.335906982421875" width="70" height="36" />
+                </frame>
+                <frame id="306:892" name="Group 1000003076" x="-0.002175201429054141" y="81.94319915771484" width="184.82081604003906" height="71.77507019042969">
+                  <frame id="306:893" name="Group 1000003074" x="-0.002205719007179141" y="81.94319915771484" width="184.82081604003906" height="71.77507019042969" />
+                  <text id="306:897" name="Connect" x="16.745871673570946" y="103.4757308959961" width="121" height="36" />
+                </frame>
+                <frame id="306:898" name="Group 1000003077" x="-0.004128326661884785" y="26.916664123535156" width="218.3158416748047" height="208.74478149414062">
+                  <frame id="306:899" name="Group 1000003075" x="-0.003975738771259785" y="26.916664123535156" width="218.3158416748047" height="208.74478149414062" />
+                  <text id="306:903" name="Convert" x="16.745871673338115" y="185.41889190673828" width="114" height="36" />
+                </frame>
+              </frame>
+              <frame id="306:904" name="Group 1000003073" x="-0.0001776177086867392" y="245.82965087890625" width="253.60525512695312" height="71.77507019042969">
+                <rounded-rectangle id="306:905" name="Rectangle 6091" x="253.60487914498663" y="245.82964456224727" width="253.60525512695312" height="71.77507019042969" />
+                <vector id="306:906" name="Vector" x="219.64795470651006" y="273.9414520263672" width="15.654761293498666" height="22.244742278742706" />
+                <vector id="306:907" name="Vector" x="219.64795470651006" y="273.9414520263672" width="15.654761293498666" height="22.244742278742706" />
+                <text id="306:908" name="Repeat" x="19.73776984628057" y="263.7733154296875" width="100" height="36" />
+              </frame>
+            </frame>
+          </frame>
+          <text id="306:909" name="Popular Transfers" x="143.40625" y="481.2680969238281" width="224" height="124" />
+          <text id="306:910" name="Analyze &amp; Optimize" x="584.3982543945312" y="922.2589721679688" width="246" height="120" />
+          <ellipse id="306:911" name="Ellipse 2737" x="136.013671875" y="617.9996337890625" width="274.6953430175781" height="274.6953430175781" />
+          <ellipse id="306:912" name="Ellipse 2738" x="298.61328125" y="858.2041015625" width="224.19081115722656" height="224.19081115722656" />
+          <ellipse id="306:913" name="Ellipse 2739" x="197.60546875" y="1042.9765625" width="163.83177185058594" height="163.83177185058594" />
+          <ellipse id="306:914" name="Ellipse 2740" x="224.705078125" y="901.3173828125" width="68.98180389404297" height="68.98180389404297" />
+          <ellipse id="306:915" name="Ellipse 2741" x="149.5662841796875" y="1050.3681640625" width="48.0408935546875" height="48.0408935546875" />
+          <text id="306:916" name="Lower AD Cost" x="227.9414291381836" y="1147.242919921875" width="108" height="18" />
+          <text id="306:917" name="More Conversations" x="339.791015625" y="1005.4873046875" width="147" height="18" />
+          <text id="306:918" name="Open Rate" x="236.31640625" y="800.9281616210938" width="76" height="18" />
+          <text id="306:919" name="98%" x="202.96484375" y="695.4796752929688" width="171.463134765625" height="90.70952606201172" />
+          <text id="306:920" name="3X" x="373.8848876953125" y="925.9365234375" width="78" height="72" />
+          <text id="306:921" name="45%" x="227.9414291381836" y="1082.0470581054688" width="104" height="60" />
+          <text id="306:922" name="Text" x="140.943359375" y="1270.86328125" width="0" height="37" />
+          <text id="306:923" name="Track every open, click, and sale to maximize your campaign ROI in real-time." x="588.0119018554688" y="1220.812255859375" width="349.30535888671875" height="75" />
+          <frame id="306:924" name="Group 1000003082" x="617.3204345703125" y="1050.345703125" width="280.85650634765625" height="163.83206176757812">
+            <rounded-rectangle id="306:925" name="Rectangle 6152" x="617.3205570889986" y="1071.286720275879" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:926" name="Rectangle 6160" x="671.5216064453125" y="1071.2867431640625" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:927" name="Rectangle 6168" x="725.7208251953125" y="1051.5777587890625" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:928" name="Rectangle 6176" x="778.6893615722656" y="1050.345674921784" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:929" name="Rectangle 6185" x="874.7716064453125" y="1087.30078125" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:930" name="Rectangle 6153" x="617.3205570889986" y="1104.5459899902344" width="9.854541778564453" height="20.940900802612305" />
+            <rounded-rectangle id="306:931" name="Rectangle 6161" x="671.5216064453125" y="1104.5460205078125" width="9.854541778564453" height="20.940900802612305" />
+            <rounded-rectangle id="306:932" name="Rectangle 6169" x="725.7208251953125" y="1084.8367919921875" width="9.854541778564453" height="20.940900802612305" />
+            <rounded-rectangle id="306:933" name="Rectangle 6177" x="778.6893615722656" y="1083.6049423217773" width="9.854541778564453" height="20.940900802612305" />
+            <rounded-rectangle id="306:934" name="Rectangle 6186" x="874.7716064453125" y="1120.5594482421875" width="9.854541778564453" height="20.940900802612305" />
+            <rounded-rectangle id="306:935" name="Rectangle 6154" x="617.3205570889986" y="1129.1821899414062" width="9.854541778564453" height="45.57725524902344" />
+            <rounded-rectangle id="306:936" name="Rectangle 6162" x="671.5216064453125" y="1129.18212890625" width="9.854541778564453" height="45.57725524902344" />
+            <rounded-rectangle id="306:937" name="Rectangle 6170" x="725.7208251953125" y="1109.4736328125" width="9.854541778564453" height="45.57725524902344" />
+            <rounded-rectangle id="306:938" name="Rectangle 6178" x="778.6893615722656" y="1108.241641998291" width="9.854541778564453" height="45.57725524902344" />
+            <rounded-rectangle id="306:939" name="Rectangle 6187" x="874.7716064453125" y="1145.1956787109375" width="9.854541778564453" height="45.57725524902344" />
+            <rounded-rectangle id="306:940" name="Rectangle 6155" x="630.8712158203125" y="1090.99609375" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:941" name="Rectangle 6163" x="685.0726013183594" y="1090.9958801269531" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:942" name="Rectangle 6171" x="739.2735595703125" y="1071.2867431640625" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:943" name="Rectangle 6188" x="835.3536376953125" y="1108.24169921875" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:944" name="Rectangle 6179" x="792.2403564453125" y="1070.0546875" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:945" name="Rectangle 6189" x="888.3223876953125" y="1107.009765625" width="9.854541778564453" height="75.14088439941406" />
+            <rounded-rectangle id="306:946" name="Rectangle 6156" x="644.4217758178711" y="1098.3868141174316" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:947" name="Rectangle 6164" x="698.6251220703125" y="1078.677734375" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:948" name="Rectangle 6172" x="752.8206481933594" y="1078.6775302886963" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:949" name="Rectangle 6190" x="848.9044189453125" y="1115.6318359375" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:950" name="Rectangle 6180" x="805.7930908203125" y="1077.4459228515625" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:951" name="Rectangle 6157" x="644.4217758178711" y="1151.354995727539" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:952" name="Rectangle 6165" x="698.6251220703125" y="1131.6461181640625" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:953" name="Rectangle 6173" x="752.8206481933594" y="1131.6460800170898" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:954" name="Rectangle 6191" x="848.9044342041016" y="1184.6141357421875" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:955" name="Rectangle 6181" x="805.7930908203125" y="1130.4139404296875" width="9.854541778564453" height="29.56362533569336" />
+            <rounded-rectangle id="306:956" name="Rectangle 6158" x="657.9708251953125" y="1098.3868408203125" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:957" name="Rectangle 6166" x="712.1718215942383" y="1078.6775302886963" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:958" name="Rectangle 6174" x="766.3731689453125" y="1078.677734375" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:959" name="Rectangle 6192" x="862.4532470703125" y="1115.6318359375" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:960" name="Rectangle 6182" x="819.3381958007812" y="1113.1686820983887" width="9.854541778564453" height="52.96815872192383" />
+            <rounded-rectangle id="306:961" name="Rectangle 6159" x="657.9708251953125" y="1168.6005859375" width="9.854541778564453" height="8.622725486755371" />
+            <rounded-rectangle id="306:962" name="Rectangle 6167" x="712.1718215942383" y="1137.8047561645508" width="9.854541778564453" height="8.622725486755371" />
+            <rounded-rectangle id="306:963" name="Rectangle 6175" x="766.3731689453125" y="1137.8048095703125" width="9.854541778564453" height="8.622725486755371" />
+            <rounded-rectangle id="306:964" name="Rectangle 6183" x="819.3381958007812" y="1188.309799194336" width="9.854541778564453" height="8.622725486755371" />
+          </frame>
+        </frame>
+      </frame>
+      <text id="306:965" name="WHATSAPP-FIRST MARKETING" x="177.099609375" y="123.85022735595703" width="315" height="25" />
+      <frame id="306:966" name="Group 1000003094" x="984.29296875" y="175.88711547851562" width="408.19989013671875" height="261.97900390625">
+        <rounded-rectangle id="306:967" name="Rectangle 6082" x="984.29296875" y="175.8871612548828" width="407.921630859375" height="261.97900390625" />
+        <rounded-rectangle id="306:968" name="Rectangle 6086" x="1169.990234375" y="196.82135009765625" width="222.50271606445312" height="72.97132110595703" />
+        <text id="306:969" name="Send campaigns that get read, not ignored, with rich media and interactive buttons." x="1008.49609375" y="299.10101318359375" width="277.5303039550781" height="96" />
+        <text id="306:970" name="Broadcast with impact" x="1239.96875" y="214.1673126220703" width="120.2232437133789" height="38" />
+        <vector id="306:971" name="Vector" x="1199" y="223.99990844726562" width="25" height="24" />
+      </frame>
+      <frame id="306:972" name="CTA" x="657.640625" y="364.7850036621094" width="302.6808896354728" height="93.89198946849137">
+        <rounded-rectangle id="306:973" name="Rectangle 2" x="657.640624999999" y="364.7852172851637" width="302.6808896354728" height="93.89198946849137" />
+        <text id="306:974" name="Start Driving Sales" x="696.275389763306" y="371.2654726881568" width="225.07740539948145" height="47.336354327787376" />
+      </frame>
+      <frame id="306:975" name="Group 1000003095" x="1081.0654296875" y="849.2434692382812" width="652.2833652223021" height="529.7565270244486">
+        <rounded-rectangle id="306:976" name="Rectangle 6193" x="1117.7421589293142" y="850.3385130201215" width="608.8735957398809" height="527.9538308607862" />
+        <rounded-rectangle id="306:977" name="Rectangle 6194" x="1139.4882507118186" y="968.745862435933" width="545.792248239457" height="337.4485342951066" />
+        <text id="306:978" name="Summer Collection..." x="1141.2558268805185" y="1204.302233609358" width="282.85922015458345" height="41.401122227311134" />
+        <text id="306:979" name="Get 20% off your first order!" x="1140.2655934881043" y="1237.6254754949514" width="315.7251477614045" height="38.387734077870846" />
+        <text id="306:980" name="Shop Now" x="1138.4159854216684" y="1299.5117204018757" width="116.8137874379754" height="32.44890984892845" />
+        <text id="306:981" name="Sponsored" x="1212.9511386823424" y="923.290354730894" width="115.75454618781805" height="30.419957362115383" />
+        <text id="306:982" name="Urban Styles" x="1213.8066153293562" y="894.7280405873709" width="148.7995338216424" height="33.403896659612656" />
+        <text id="306:983" name="Learn More" x="1526.009731381635" y="1312.4451985888538" width="121.75187363475561" height="30.59901738911867" />
+        <rounded-rectangle id="306:984" name="Rectangle 6195" x="1476.956989863921" y="1245.636481084417" width="166.84993506393812" height="35.557296659751955" />
+        <text id="306:985" name="Shop on Whatsapp" x="1490.3925617669202" y="1251.4829184904925" width="137.47615678608418" height="22.080519624054432" />
+        <ellipse id="306:986" name="Ellipse 2742" x="1140.3573931130318" y="892.5352312310042" width="59.531540012710366" height="59.53154001271014" />
+        <text id="306:987" name="US" x="1153.4882500252334" y="908.5819826229482" width="32.79151650518179" height="27.94296032190323" />
+        <ellipse id="306:988" name="Ellipse 2743" x="1645.4980408153936" y="957.9879893485995" width="5.602968494883555" height="5.602968494883498" />
+        <ellipse id="306:989" name="Ellipse 2744" x="1631.902358100449" y="957.5819229654371" width="5.602968494883555" height="5.602968494883498" />
+        <ellipse id="306:990" name="Ellipse 2745" x="1618.3008115621349" y="957.1759181248494" width="5.602968494883555" height="5.602968494883498" />
+        <frame id="306:991" name="Group 1000003084" x="1075.6034854762179" y="1032.1825008036517" width="71.60413300837729" height="60.571451897691986">
+          <rounded-rectangle id="306:992" name="Rectangle 6196" x="1075.6034854762152" y="1032.1823787333424" width="71.60413300837729" height="60.571451897691986" />
+          <rounded-rectangle id="306:993" name="image 23" x="1086.7597356422984" y="1046.1289120056772" width="46.55032021199008" height="33.13556836596672" />
+        </frame>
+        <rounded-rectangle id="306:994" name="Rectangle 6197" x="1639.1659948778188" y="1170.1678468915688" width="71.60413300837729" height="60.571451897691986" />
+        <rounded-rectangle id="306:995" name="image 24" x="1651.167983665275" y="1178.694222129031" width="45.259972759292964" height="43.67917594581468" />
+      </frame>
+      <frame id="306:996" name="Group 1000003096" x="613.1328125" y="540.7432250976562" width="316.4084167480469" height="70.57881927490234">
+        <rounded-rectangle id="306:997" name="Rectangle 6198" x="613.1328125" y="540.7431030273438" width="316.4084167480469" height="70.57881927490234" />
+        <text id="306:998" name="Wow! love that Denim Jacket! 😍 Do you have it in Medium?" x="625.09765625" y="549.1171264648438" width="293.0815124511719" height="48" />
+      </frame>
+      <frame id="306:999" name="Group 1000003097" x="584.423828125" y="648.4057006835938" width="314.61407470703125" height="150.72764587402344">
+        <rounded-rectangle id="306:1000" name="Rectangle 6199" x="584.423828125" y="648.4057006835938" width="314.61407470703125" height="150.72764587402344" />
+        <text id="306:1001" name="Urban Styles Bot Yes! 🙌 We have 3 left in Medium. Want me to add it to your cart with the 20% discount applied?" x="596.982421875" y="663.9570922851562" width="289.4927673339844" height="96" />
+        <rounded-rectangle id="306:1002" name="Rectangle 6200" x="596.982421875" y="769.8253173828125" width="62.80318832397461" height="16.747514724731445" />
+        <rounded-rectangle id="306:1003" name="Rectangle 6201" x="672.947151184082" y="769.8253021240234" width="62.80318832397461" height="16.747514724731445" />
+        <text id="306:1004" name="Yes, add it!" x="604.7596282958984" y="766.2363967895508" width="48" height="24" />
+        <text id="306:1005" name="Show sizing" x="680.724609375" y="766.2363891601562" width="52" height="24" />
+      </frame>
+    </frame>
+    <frame id="306:1006" name="Group 1000003128" x="125" y="1529" width="1677.9993896484375" height="1551.0185546875">
+      <rounded-rectangle id="306:1007" name="Rectangle 6210" x="1462.0078125" y="3062.3681640625" width="331.5643310546875" height="300.05474853515625" />
+      <rounded-rectangle id="306:1008" name="Rectangle 6202" x="125" y="1529.0003662109375" width="971.1962890625" height="785.8335571289062" />
+      <rounded-rectangle id="306:1009" name="Rectangle 6203" x="125" y="2400.1181640625" width="527.3700561523438" height="287.1816711425781" />
+      <rounded-rectangle id="306:1010" name="Rectangle 6204" x="696.751953125" y="2400.1181640625" width="527.3700561523438" height="287.1816711425781" />
+      <rounded-rectangle id="306:1011" name="Rectangle 6205" x="1268.5078125" y="2400.1181640625" width="527.3700561523438" height="287.1816711425781" />
+      <rounded-rectangle id="306:1012" name="Rectangle 6208" x="1138.900390625" y="2314.4375" width="332.04583740234375" height="785.4373779296875" />
+      <text id="306:1013" name="Accelerate pipeline, increase conversions, and shorten sales cycles." x="213.763671875" y="1603.8416748046875" width="590.02783203125" height="327" />
+      <ellipse id="306:1014" name="Ellipse 2746" x="222.470703125" y="2129.4716796875" width="104.4297103881836" height="104.4297103881836" />
+      <vector id="306:1015" name="Arrow 1" x="256.408203125" y="2202.572265625" width="36.55039678799494" height="41.771879680305574" />
+      <text id="306:1016" name="WHATSAPP CONNECT FOR SALES" x="570.564453125" y="2146.8759765625" width="465.58245849609375" height="96" />
+      <text id="306:1017" name="Reduction in Sales Cycle" x="158.0703125" y="2566.335205078125" width="187" height="79" />
+      <text id="306:1018" name="Faster Responses" x="729.822265625" y="2566.335205078125" width="165" height="79" />
+      <text id="306:1019" name="Revenue Growth" x="1301.57421875" y="2566.335205078125" width="130" height="79" />
+      <text id="306:1020" name="30%" x="388.685546875" y="2576.778564453125" width="231" height="40" />
+      <text id="306:1021" name="3X" x="1023.96484375" y="2578.51904296875" width="144" height="40" />
+      <text id="306:1022" name="20%" x="1532.19140625" y="2576.778564453125" width="228" height="40" />
+      <rounded-rectangle id="306:1023" name="Rectangle 209" x="1138.900390625" y="1529" width="60.672828674316406" height="785.4373779296875" />
+      <rounded-rectangle id="306:1024" name="Rectangle 210" x="1183.02734375" y="1529" width="61.77597427368164" height="785.4373779296875" />
+      <rounded-rectangle id="306:1025" name="Rectangle 211" x="1228.25390625" y="1529" width="60.672828674316406" height="785.4373779296875" />
+      <rounded-rectangle id="306:1026" name="Rectangle 212" x="1273.484375" y="1529" width="59.5696907043457" height="785.4373779296875" />
+      <rounded-rectangle id="306:1027" name="Rectangle 213" x="1317.609375" y="1529" width="60.672828674316406" height="785.4373779296875" />
+      <rounded-rectangle id="306:1028" name="Rectangle 214" x="1361.736328125" y="1529" width="60.672828674316406" height="785.4373779296875" />
+      <rounded-rectangle id="306:1029" name="Rectangle 215" x="1411.376953125" y="1529" width="59.5696907043457" height="785.4373779296875" />
+      <rounded-rectangle id="306:1030" name="Rectangle 6209" x="1138.900390625" y="2314.4375" width="332.04583740234375" height="412.57525634765625" />
+      <text id="306:1031" name="One single workspace for all your sales reps to collaborate, communicate, and convert leads" x="1143.3125" y="2012.1763916015625" width="319.91131591796875" height="202.97821044921875" />
+      <rounded-rectangle id="306:1032" name="Rectangle 6206" x="1500.619140625" y="1996.732421875" width="302.2610168457031" height="317.70501708984375" />
+      <frame id="306:1033" name="Group 1000003073" x="1529.2998046875" y="2232.04296875" width="199.5087890625" height="56.46474838256836">
+        <rounded-rectangle id="306:1034" name="Rectangle 6091" x="1728.80859375" y="2232.04296875" width="199.5087890625" height="56.46474838256836" />
+        <vector id="306:1035" name="Vector" x="1701.10546875" y="2242" width="12.315447483368928" height="26.1513344636669" />
+        <text id="306:1036" name="Win" x="1544.828125" y="2246.1591796875" width="43" height="28" />
+      </frame>
+      <frame id="306:1037" name="Group 1000003078" x="1529.296875" y="2038.65185546875" width="128.796630859375" height="56.566097259521484">
+        <rounded-rectangle id="306:1038" name="Rectangle 6094" x="1658.093505859375" y="2038.65185546875" width="128.796630859375" height="56.566097259521484" />
+        <text id="306:1039" name="Engage" x="1543.415771484375" y="2054.6494140625" width="84" height="28" />
+      </frame>
+      <frame id="306:1040" name="Group 1000003076" x="1529.298583984375" y="2103.115234375" width="145.39674377441406" height="56.46474838256836">
+        <frame id="306:1041" name="Group 1000003074" x="1529.298568725586" y="2103.115234375" width="145.39674377441406" height="56.46474838256836" />
+        <text id="306:1044" name="Qualify" x="1542.4727783203125" y="2120.0546875" width="79" height="28" />
+      </frame>
+      <frame id="306:1045" name="Group 1000003077" x="1529.2998046875" y="2054" width="171.7469482421875" height="170.04434204101562">
+        <frame id="306:1046" name="Group 1000003075" x="1529.2999267578125" y="2054" width="171.7469482421875" height="170.04434204101562" />
+        <text id="306:1050" name="Assign" x="1542.4727802276611" y="2184.519027709961" width="76" height="28" />
+      </frame>
+      <rounded-rectangle id="306:1051" name="Rectangle 6207" x="1501.0234375" y="1529.0001220703125" width="301.9759216308594" height="435.9940490722656" />
+      <frame id="306:1052" name="Group 1000003099" x="1539.2734375" y="1611.673828125" width="248.91542053222656" height="55.52367401123047">
+        <rounded-rectangle id="306:1053" name="Rectangle 6198" x="1539.273512867141" y="1611.673814767748" width="248.91542053222656" height="55.52367401123047" />
+        <text id="306:1054" name="I&#39;d like to schedule a product walkthrough." x="1548.68359375" y="1618.2615966796875" width="230.5643768310547" height="38" />
+      </frame>
+      <frame id="306:1055" name="Group 1000003100" x="1516.689453125" y="1696.0880126953125" width="247.15029907226562" height="116.4677734375">
+        <rounded-rectangle id="306:1056" name="Rectangle 6199" x="1516.689453125" y="1696.0880126953125" width="247.15029907226562" height="97.46772766113281" />
+        <text id="306:1057" name="Happy to set up. Please let me know if I should add anyone else who&#39;d be involved in taking a decision." x="1526.5703125" y="1708.605224609375" width="227.74114990234375" height="95" />
+        <text id="306:1058" name="Collecting qualification information before confirming meeting" x="1535.8358936309814" y="1793.5557479858398" width="209" height="19" />
+      </frame>
+      <frame id="306:1059" name="Group 1000003101" x="1516.689453125" y="1830.10546875" width="247.15029907226562" height="104.2843017578125">
+        <rounded-rectangle id="306:1060" name="Rectangle 6199" x="1516.689453125" y="1830.10546875" width="247.15029907226562" height="81.80326843261719" />
+        <text id="306:1061" name="Thanks! I have shared the invite and forwarded your details to my sales team." x="1526.5703125" y="1842.623046875" width="227.74114990234375" height="57" />
+        <text id="306:1062" name="Ticket routed to Keith by Aibo(bot) for demo scheduling." x="1535.8358936309814" y="1915.389778137207" width="190" height="19" />
+      </frame>
+      <frame id="306:1063" name="Group 1000003102" x="125" y="2755.694580078125" width="1668.734375" height="324.32427978515625">
+        <rounded-rectangle id="306:1064" name="Rectangle 6210" x="125.00000000000364" y="3055.749237060547" width="331.5643310546875" height="300.05474853515625" />
+        <rounded-rectangle id="306:1065" name="Rectangle 6210" x="457.044921875" y="3080.018798828125" width="37.50684356689453" height="324.3238525390625" />
+        <rounded-rectangle id="306:1066" name="Rectangle 6218" x="265.099609375" y="2755.694580078125" width="24.269132614135742" height="300.05474853515625" />
+        <rounded-rectangle id="306:1067" name="Rectangle 6211" x="125.00000000000364" y="2755.694621090035" width="40.81626892089844" height="298.95159912109375" />
+        <rounded-rectangle id="306:1068" name="Rectangle 6219" x="282.75" y="2755.694580078125" width="24.269132614135742" height="300.05474853515625" />
+        <rounded-rectangle id="306:1069" name="Rectangle 6212" x="160.30084609985352" y="2755.694621090035" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1070" name="Rectangle 6220" x="300.400390625" y="2755.694580078125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1071" name="Rectangle 6213" x="181.259765625" y="2755.694580078125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1072" name="Rectangle 6228" x="204.427734375" y="2755.694580078125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1073" name="Rectangle 6221" x="318.048828125" y="2755.694580078125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1074" name="Rectangle 6222" x="334.59765625" y="2755.694580078125" width="24.269132614135742" height="300.05474853515625" />
+        <rounded-rectangle id="306:1075" name="Rectangle 6215" x="228.6953125" y="2755.694580078125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1076" name="Rectangle 6223" x="352.24609375" y="2755.694580078125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1077" name="Rectangle 6226" x="391.9610900878906" y="2755.694621090035" width="30.88798713684082" height="300.05474853515625" />
+        <rounded-rectangle id="306:1078" name="Rectangle 6216" x="247.44921875" y="2755.694580078125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1079" name="Rectangle 6224" x="371" y="2755.694580078125" width="24.269132614135742" height="300.05474853515625" />
+        <rounded-rectangle id="306:1080" name="Rectangle 6217" x="208.837890625" y="3008.314208984375" width="248.20704650878906" height="217.3190460205078" />
+        <text id="306:1081" name="Manage high lead volume easily on WhatsApp with Connect AI automation" x="227.591796875" y="2804.232666015625" width="218.4221954345703" height="79.42625427246094" />
+        <rounded-rectangle id="306:1082" name="Rectangle 6229" x="1793.734375" y="3062.000244140625" width="34.657615661621094" height="299.6864013671875" />
+        <rounded-rectangle id="306:1083" name="Rectangle 6230" x="1603.2109375" y="2762.313720703125" width="24.269132614135742" height="300.05474853515625" />
+        <rounded-rectangle id="306:1084" name="Rectangle 6231" x="1463.111572265625" y="2762.3135294914246" width="40.81626892089844" height="298.95159912109375" />
+        <rounded-rectangle id="306:1085" name="Rectangle 6232" x="1620.861328125" y="2762.313720703125" width="24.269132614135742" height="300.05474853515625" />
+        <rounded-rectangle id="306:1086" name="Rectangle 6233" x="1498.4124755859375" y="2762.3135294914246" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1087" name="Rectangle 6234" x="1638.51171875" y="2762.313720703125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1088" name="Rectangle 6235" x="1519.3731689453125" y="2762.3135294914246" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1089" name="Rectangle 6236" x="1542.5390625" y="2762.313720703125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1090" name="Rectangle 6237" x="1656.16015625" y="2762.313720703125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1091" name="Rectangle 6238" x="1672.708984375" y="2762.313720703125" width="24.269132614135742" height="300.05474853515625" />
+        <rounded-rectangle id="306:1092" name="Rectangle 6239" x="1566.806640625" y="2762.313720703125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1093" name="Rectangle 6240" x="1690.359375" y="2762.313720703125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1094" name="Rectangle 6241" x="1736.691162109375" y="2762.3135294914246" width="24.269132614135742" height="300.05474853515625" />
+        <rounded-rectangle id="306:1095" name="Rectangle 6242" x="1585.560546875" y="2762.313720703125" width="23.165990829467773" height="300.05474853515625" />
+        <rounded-rectangle id="306:1096" name="Rectangle 6243" x="1709.111328125" y="2762.313720703125" width="24.269132614135742" height="300.05474853515625" />
+      </frame>
+      <frame id="306:1097" name="Group 1000003104" x="504.482421875" y="2762.3134765625" width="874.6248168945312" height="300.05474853515625">
+        <rounded-rectangle id="306:1098" name="Rectangle 6210" x="504.482421875" y="3062.3681640625" width="874.6248168945312" height="300.05474853515625" />
+        <rounded-rectangle id="306:1099" name="Rectangle 6217" x="603.763671875" y="3012.7265625" width="654.7388916015625" height="217.3190460205078" />
+        <text id="306:1100" name="Monitor customer chats ensures high-quality customer experience" x="643.4765472412109" y="2867.111885070801" width="576.1702270507812" height="79.42625427246094" />
+      </frame>
+      <frame id="306:1101" name="Group 1000003103" x="1463.111328125" y="2795.407470703125" width="271.373046875" height="217.3190460205078">
+        <rounded-rectangle id="306:1102" name="Rectangle 6217" x="1734.4843139648438" y="3012.726593017578" width="271.373046875" height="217.3190460205078" />
+        <text id="306:1103" name="Ensure no sales-ready leads slip through the cracks with real-time, instant qualification" x="1481.8654613494873" y="2819.676633834839" width="233.86619567871094" height="163.26507568359375" />
+      </frame>
+    </frame>
+    <frame id="306:1104" name="Group 1000003127" x="125" y="3230.0185546875" width="1664.0003662109375" height="954.6972045898438">
+      <rounded-rectangle id="306:1105" name="Rectangle 6257" x="125" y="3230.0185546875" width="791.9652099609375" height="951.443115234375" />
+      <text id="306:1106" name="Delight customers and handle questions at scale – Work in perfect harmony with WhatsApp Connect AI" x="212.083984375" y="3303.62109375" width="580.2620239257812" height="450" />
+      <rounded-rectangle id="306:1107" name="Rectangle 6258" x="939.5703125" y="3230.0185546875" width="518.574462890625" height="229.995361328125" />
+      <rounded-rectangle id="306:1108" name="Rectangle 6259" x="1491.7421875" y="3230.0185546875" width="297.2581787109375" height="393.8128356933594" />
+      <rounded-rectangle id="306:1109" name="Rectangle 6260" x="939.537109375" y="3730.150390625" width="518.574462890625" height="200.70352172851562" />
+      <rounded-rectangle id="306:1110" name="Rectangle 6261" x="939.537109375" y="3467.6083984375" width="238.6744384765625" height="234.33489990234375" />
+      <rounded-rectangle id="306:1111" name="Rectangle 6262" x="1224.861572265625" y="3467.6083984375" width="238.6744384765625" height="234.33489990234375" />
+      <rounded-rectangle id="306:1112" name="Rectangle 6263" x="939.537109375" y="3950.380859375" width="518.574462890625" height="234.33489990234375" />
+      <rounded-rectangle id="306:1113" name="Rectangle 6264" x="1491.7421875" y="3869.015625" width="297.2581787109375" height="312.446533203125" />
+      <frame id="306:1114" name="Group 1000003118" x="1519.8609619140625" y="4100.4306640625" width="196.20663452148438" height="55.53017807006836">
+        <rounded-rectangle id="306:1115" name="Rectangle 6091" x="1716.0675964355469" y="4100.4306640625" width="196.20663452148438" height="55.53017807006836" />
+        <vector id="306:1116" name="Vector" x="1689.1027526855469" y="4117.017578125" width="12.111609908609125" height="22.73001088637284" />
+        <text id="306:1117" name="Resolve" x="1535.1320495605469" y="4114.3134765625" width="86" height="28" />
+      </frame>
+      <frame id="306:1118" name="Group 1000003119" x="1519.9444580078125" y="3910.240234375" width="126.66487121582031" height="55.629844665527344">
+        <rounded-rectangle id="306:1119" name="Rectangle 6094" x="1646.6093292236328" y="3910.240234375" width="126.66487121582031" height="55.629844665527344" />
+        <text id="306:1120" name="Inquiry" x="1533.8280639648438" y="3925.97265625" width="76" height="28" />
+      </frame>
+      <frame id="306:1121" name="Group 1000003120" x="1519.947265625" y="3973.6376953125" width="142.99020385742188" height="55.53017807006836">
+        <frame id="306:1122" name="Group 1000003074" x="1519.947265625" y="3973.6376953125" width="142.99020385742188" height="55.53017807006836" />
+        <text id="306:1125" name="Respond" x="1532.90234375" y="3990.296875" width="97" height="28" />
+      </frame>
+      <frame id="306:1126" name="Group 1000003121" x="1519.94921875" y="3925.0185546875" width="168.904296875" height="167.54678344726562">
+        <frame id="306:1127" name="Group 1000003075" x="1519.94921875" y="3925.0185546875" width="168.904296875" height="167.54678344726562" />
+        <text id="306:1131" name="Escalate" x="1532.90234375" y="4053.693359375" width="93" height="28" />
+      </frame>
+      <rounded-rectangle id="306:1132" name="Rectangle 6265" x="1491.7421875" y="3659.6328125" width="297.2581787109375" height="169.2418670654297" />
+      <frame id="306:1133" name="Group 1000003122" x="1491.8172607421875" y="3679.16015625" width="218.0616455078125" height="40.14070129394531">
+        <rounded-rectangle id="306:1134" name="Rectangle 6092" x="1709.87890625" y="3679.16015625" width="218.0616455078125" height="40.14070129394531" />
+        <text id="306:1135" name="MULTILINGUAL" x="1528.626953125" y="3690.0087890625" width="117.90510559082031" height="19" />
+      </frame>
+      <frame id="306:1136" name="Group 1000003123" x="1570.9375" y="3725.810546875" width="218.0616455078125" height="40.14070129394531">
+        <rounded-rectangle id="306:1137" name="Rectangle 6245" x="1570.9375" y="3725.810546875" width="218.0616455078125" height="40.14070129394531" />
+        <text id="306:1138" name="CONTEXTUAL" x="1634.283203125" y="3736.66015625" width="117.90510559082031" height="19" />
+      </frame>
+      <frame id="306:1139" name="Group 1000003124" x="1491.7410888671875" y="3772.4609375" width="218.0616455078125" height="40.14070129394531">
+        <rounded-rectangle id="306:1140" name="Rectangle 6246" x="1709.802734375" y="3772.4609375" width="218.0616455078125" height="40.14070129394531" />
+        <text id="306:1141" name="EMPATHETIC" x="1528.552734375" y="3783.3095703125" width="117.90510559082031" height="19" />
+      </frame>
+      <text id="306:1142" name="Provide instant, accurate answers grounded in your knowledge base 24/7 and resolve most queries without human involvement" x="973.1681518554688" y="3772.4609375" width="440.46282958984375" height="116" />
+      <text id="306:1143" name="Enhance your support operations with data-driven insights on response time, resolutions, and agent-wise performance" x="989.439453125" y="4011.134765625" width="407.9163513183594" height="116" />
+      <text id="306:1144" name="Intelligently route complex conversations to the right human agent by setting advanced routing rules" x="973.1681518554688" y="3542.46484375" width="161.64768981933594" height="114" />
+      <text id="306:1145" name="Collaborate better with a unified Team Inbox for all messaging platforms, with tags, contact attributes, history, and more" x="1260.66015625" y="3530.53125" width="161.64768981933594" height="133" />
+      <rounded-rectangle id="306:1146" name="Rectangle 6266" x="1491.7421875" y="3230.0185546875" width="54.24419021606445" height="393.8128356933594" />
+      <rounded-rectangle id="306:1147" name="Rectangle 6267" x="1491.7421875" y="3415.533203125" width="54.24419021606445" height="208.29769897460938" />
+      <rounded-rectangle id="306:1148" name="Rectangle 6268" x="1531.880859375" y="3230.0185546875" width="54.24419021606445" height="393.8128356933594" />
+      <rounded-rectangle id="306:1149" name="Rectangle 6269" x="1531.880859375" y="3415.533203125" width="54.24419021606445" height="208.29769897460938" />
+      <rounded-rectangle id="306:1150" name="Rectangle 6270" x="1572.0234375" y="3230.0185546875" width="54.24419021606445" height="393.8128356933594" />
+      <rounded-rectangle id="306:1151" name="Rectangle 6271" x="1572.0234375" y="3415.533203125" width="54.24419021606445" height="208.29769897460938" />
+      <rounded-rectangle id="306:1152" name="Rectangle 6272" x="1612.1624755859375" y="3230.0185446807627" width="53.159305572509766" height="393.8128356933594" />
+      <rounded-rectangle id="306:1153" name="Rectangle 6273" x="1612.1624755859375" y="3415.533203125" width="53.159305572509766" height="208.29769897460938" />
+      <rounded-rectangle id="306:1154" name="Rectangle 6274" x="1651.218994140625" y="3230.0185446807627" width="55.32907485961914" height="393.8128356933594" />
+      <rounded-rectangle id="306:1155" name="Rectangle 6275" x="1651.218994140625" y="3415.533203125" width="55.32907485961914" height="208.29769897460938" />
+      <rounded-rectangle id="306:1156" name="Rectangle 6276" x="1691.361328125" y="3230.0185446807627" width="54.24419021606445" height="393.8128356933594" />
+      <rounded-rectangle id="306:1157" name="Rectangle 6277" x="1691.361328125" y="3415.533203125" width="54.24419021606445" height="208.29769897460938" />
+      <rounded-rectangle id="306:1158" name="Rectangle 6278" x="1735.83984375" y="3230.0185546875" width="53.159305572509766" height="393.8128356933594" />
+      <rounded-rectangle id="306:1159" name="Rectangle 6279" x="1735.83984375" y="3415.533203125" width="53.159305572509766" height="208.29769897460938" />
+      <frame id="306:1160" name="Group 1000003125" x="179.03131484985352" y="3950.3809814453125" width="309.19189453125" height="156.2232666015625">
+        <rounded-rectangle id="306:1161" name="Rectangle 6250" x="179.0313797713752" y="3950.381080874213" width="309.19189453125" height="156.2232666015625" />
+        <text id="306:1162" name="CSAT SCORE" x="252.80475234985352" y="3993.7764892578125" width="161.64768981933594" height="19" />
+        <frame id="306:1163" name="Group 1000003114" x="252.80475234985352" y="4023.0684814453125" width="161.64768981933594" height="33">
+          <text id="306:1164" name="4.9" x="252.80475234985352" y="4023.0684814453125" width="161.64768981933594" height="33" />
+          <star id="306:1165" name="Star 2" x="360.2070960998535" y="4026.3233642578125" width="24.952327728271484" height="24.952327728271484" />
+        </frame>
+        <rounded-rectangle id="306:1166" name="Rectangle 6251" x="244.12311172485352" y="4065.3790283203125" width="180.09071350097656" height="9.763954162597656" />
+        <rounded-rectangle id="306:1167" name="Rectangle 6252" x="244.12311172485352" y="4065.3790283203125" width="172.49652099609375" height="9.763954162597656" />
+      </frame>
+      <frame id="306:1168" name="Group 1000003126" x="553.31640625" y="3950.380859375" width="309.19189453125" height="156.2232666015625">
+        <rounded-rectangle id="306:1169" name="Rectangle 6253" x="553.31640625" y="3950.380859375" width="309.19189453125" height="156.2232666015625" />
+        <text id="306:1170" name="REPLY TIME" x="627.08984375" y="3993.7763671875" width="161.64768981933594" height="19" />
+        <frame id="306:1171" name="Group 1000003115" x="627.08984375" y="4023.068359375" width="161.64768981933594" height="33">
+          <text id="306:1172" name="45s" x="627.08984375" y="4023.068359375" width="161.64768981933594" height="33" />
+        </frame>
+        <rounded-rectangle id="306:1173" name="Rectangle 6254" x="618.412109375" y="4065.37890625" width="172.49652099609375" height="19.527908325195312" />
+        <text id="306:1174" name="12% vs last week" x="650.955078125" y="4066.462890625" width="113.91280364990234" height="16" />
+        <regular-polygon id="306:1175" name="Polygon 1" x="637.939453125" y="4080.56640625" width="14.103489875793457" height="11.933722496032715" />
+      </frame>
+      <text id="306:1176" name="HubSpot Salesforce Zendesk" x="219.17362213134766" y="3258.225507736206" width="490.36749267578125" height="16" />
+      <ellipse id="306:1177" name="Ellipse 2878" x="276.6717529296875" y="3264.7353515625" width="4.339535236358643" height="4.339535236358643" />
+      <ellipse id="306:1178" name="Ellipse 2879" x="352.61328125" y="3264.734375" width="4.339535236358643" height="4.339535236358643" />
+      <ellipse id="306:1179" name="Ellipse 2880" x="211.580078125" y="3264.734375" width="4.339535236358643" height="4.339535236358643" />
+      <ellipse id="306:1180" name="Ellipse 2881" x="1151.08984375" y="3314.6396484375" width="19.527908325195312" height="19.527908325195312" />
+      <ellipse id="306:1181" name="Ellipse 2882" x="1230.28515625" y="3314.6396484375" width="19.527908325195312" height="19.527908325195312" />
+      <ellipse id="306:1182" name="Ellipse 2883" x="1230.28515625" y="3354.7802734375" width="19.527908325195312" height="19.527908325195312" />
+      <ellipse id="306:1183" name="Ellipse 2884" x="1151.08984375" y="3354.7802734375" width="19.527908325195312" height="19.527908325195312" />
+      <ellipse id="306:1184" name="Ellipse 2885" x="1191.228515625" y="3314.6396484375" width="19.527908325195312" height="19.527908325195312" />
+      <ellipse id="306:1185" name="Ellipse 2886" x="1230.28515625" y="3276.66796875" width="17.35814094543457" height="17.35814094543457" />
+      <ellipse id="306:1186" name="Ellipse 2887" x="1118.5411987304688" y="3316.809410095215" width="14.103489875793457" height="14.103489875793457" />
+      <ellipse id="306:1187" name="Ellipse 2888" x="1052.3631591796875" y="3318.9794921875" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1188" name="Ellipse 2889" x="1016.5625" y="3318.9794921875" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1189" name="Ellipse 2890" x="980.76171875" y="3318.9794921875" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1190" name="Ellipse 2891" x="944.9609375" y="3318.9794921875" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1191" name="Ellipse 2892" x="1085.994140625" y="3318.9794921875" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1192" name="Ellipse 2893" x="1153.2578125" y="3276.66796875" width="17.35814094543457" height="17.35814094543457" />
+      <ellipse id="306:1193" name="Ellipse 2894" x="1120.7109375" y="3279.923828125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1194" name="Ellipse 2895" x="1120.7109375" y="3244.1220703125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1195" name="Ellipse 2896" x="1233.5390625" y="3245.20703125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1196" name="Ellipse 2897" x="1342.0274658203125" y="3245.206890106201" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1197" name="Ellipse 2898" x="1342.0274658203125" y="3279.9228515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1198" name="Ellipse 2899" x="1342.0274658203125" y="3318.9794921875" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1199" name="Ellipse 2900" x="1342.0274658203125" y="3358.03515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1200" name="Ellipse 2901" x="1342.0274658203125" y="3392.7511291503906" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1201" name="Ellipse 2902" x="1342.0274658203125" y="3425.2978515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1202" name="Ellipse 2903" x="1232.453125" y="3425.2978515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1203" name="Ellipse 2904" x="1122.880859375" y="3425.2978515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1204" name="Ellipse 2905" x="1122.880859375" y="3392.7509765625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1205" name="Ellipse 2906" x="1122.880859375" y="3356.9501953125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1206" name="Ellipse 2907" x="1230.28515625" y="3392.7509765625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1207" name="Ellipse 2908" x="1194.482421875" y="3279.923828125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1208" name="Ellipse 2909" x="1085.994140625" y="3279.923828125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1209" name="Ellipse 2910" x="1085.994140625" y="3244.1220703125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1210" name="Ellipse 2911" x="1194.482421875" y="3244.1220703125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1211" name="Ellipse 2912" x="1306.2265625" y="3245.20703125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1212" name="Ellipse 2913" x="1306.2265625" y="3279.923828125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1213" name="Ellipse 2914" x="1306.2265625" y="3318.9794921875" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1214" name="Ellipse 2915" x="1306.2265625" y="3358.03515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1215" name="Ellipse 2916" x="1306.2265625" y="3392.7509765625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1216" name="Ellipse 2917" x="1306.2265625" y="3425.2978515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1217" name="Ellipse 2918" x="1196.6524658203125" y="3425.2978515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1218" name="Ellipse 2919" x="1087.078125" y="3425.2978515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1219" name="Ellipse 2920" x="1087.078125" y="3392.7509765625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1220" name="Ellipse 2921" x="1087.078125" y="3356.9501953125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1221" name="Ellipse 2922" x="1194.482421875" y="3392.7509765625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1222" name="Ellipse 2923" x="1194.482421875" y="3356.9501953125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1223" name="Ellipse 2924" x="1052.3631591796875" y="3279.9228515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1224" name="Ellipse 2925" x="1016.5625" y="3279.923828125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1225" name="Ellipse 2926" x="980.76171875" y="3279.923828125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1226" name="Ellipse 2927" x="944.9609375" y="3279.9228515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1227" name="Ellipse 2928" x="1052.3631591796875" y="3244.122148513794" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1228" name="Ellipse 2929" x="1016.5625" y="3244.1220703125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1229" name="Ellipse 2930" x="980.76171875" y="3244.1220703125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1230" name="Ellipse 2931" x="1155.427734375" y="3244.1220703125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1231" name="Ellipse 2932" x="1270.42578125" y="3245.20703125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1232" name="Ellipse 2933" x="1270.42578125" y="3279.923828125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1233" name="Ellipse 2934" x="1269.341796875" y="3317.89453125" width="13.018606185913086" height="13.018606185913086" />
+      <ellipse id="306:1234" name="Ellipse 2935" x="1270.42578125" y="3358.03515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1235" name="Ellipse 2936" x="1270.42578125" y="3392.7509765625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1236" name="Ellipse 2937" x="1270.42578125" y="3425.2978515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1237" name="Ellipse 2938" x="1160.853515625" y="3425.2978515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1238" name="Ellipse 2939" x="1051.2794189453125" y="3425.2978515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1239" name="Ellipse 2940" x="1015.478515625" y="3425.2978515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1240" name="Ellipse 2941" x="979.67578125" y="3425.2978515625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1241" name="Ellipse 2942" x="1051.2794189453125" y="3392.7511291503906" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1242" name="Ellipse 2943" x="1015.478515625" y="3392.7509765625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1243" name="Ellipse 2944" x="979.67578125" y="3392.7509765625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1244" name="Ellipse 2945" x="943.875" y="3392.7509765625" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1245" name="Ellipse 2946" x="1051.2794189453125" y="3356.949996948242" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1246" name="Ellipse 2947" x="1015.478515625" y="3356.9501953125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1247" name="Ellipse 2948" x="979.67578125" y="3356.9501953125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1248" name="Ellipse 2949" x="943.875" y="3356.9501953125" width="10.848837852478027" height="10.848837852478027" />
+      <ellipse id="306:1249" name="Ellipse 2950" x="1158.6834716796875" y="3392.7511291503906" width="10.848837852478027" height="10.848837852478027" />
+      <text id="306:1250" name="Less Workload" x="1198.8218994140625" y="3376.478515625" width="228.9104766845703" height="39" />
+      <text id="306:1251" name="40%" x="1198.8807373046875" y="3301.621063232422" width="229" height="39" />
+      <text id="306:1252" name="80%" x="1605.654052734375" y="3345.0166015625" width="96" height="39" />
+      <text id="306:1253" name="FAQs Resolved by AI" x="1548.1558837890625" y="3236.5283203125" width="206.1279296875" height="38" />
+      <ellipse id="306:1254" name="Ellipse 2951" x="1569.85546875" y="3287.517578125" width="161.64768981933594" height="161.64768981933594" />
+      <ellipse id="306:1255" name="Ellipse 2952" x="1569.85546875" y="3287.517578125" width="161.64768981933594" height="161.64768981933594" />
+      <ellipse id="306:1256" name="Ellipse 2953" x="1569.85546875" y="3287.517578125" width="161.64768981933594" height="161.64768981933594" />
+      <ellipse id="306:1257" name="Ellipse 2954" x="1702.208740234375" y="3323.3185958862305" width="14.432829856872559" height="14.432829856872559" />
+      <text id="306:1258" name="40%" x="1531.880859375" y="3457.84375" width="133" height="72" />
+      <text id="306:1259" name="Faster Resolutions" x="1531.880859375" y="3531.6162109375" width="157" height="66" />
+    </frame>
+  </frame>
+  <frame id="306:1260" name="pg 5" x="0" y="9378" width="1920" height="1218">
+    <ellipse id="306:1261" name="Ellipse 89" x="808" y="442" width="20" height="20" hidden="true" />
+    <rounded-rectangle id="306:1262" name="Rectangle 6280" x="96" y="59" width="1727" height="1105" />
+    <vector id="306:1263" name="Polygon 5" x="1295.35498046875" y="194" width="1198.35498046875" height="929" />
+    <vector id="306:1264" name="Polygon 8" x="628" y="167" width="1198.35498046875" height="929" />
+    <vector id="306:1265" name="Polygon 3" x="1083.72021484375" y="281.953125" width="986.7189331054688" height="753.0946655273438" />
+    <vector id="306:1266" name="Polygon 4" x="828.10498046875" y="281.953125" width="986.7189331054688" height="753.0946655273438" />
+    <vector id="306:1267" name="Polygon 2" x="803.37060546875" y="434.2137756347656" width="706.369873046875" height="476.0577087402344" />
+    <vector id="306:1268" name="Polygon 7" x="1119.44873046875" y="435.8701171875" width="706.369873046875" height="476.0577087402344" />
+    <rounded-rectangle id="306:1269" name="Rectangle 6281" x="1045" y="729" width="170" height="140" />
+    <rounded-rectangle id="306:1270" name="Rectangle 6282" x="620" y="612" width="130" height="100" />
+    <rounded-rectangle id="306:1271" name="Rectangle 6284" x="1396" y="619" width="130" height="100" />
+    <rounded-rectangle id="306:1272" name="Rectangle 6286" x="1696" y="510" width="130" height="100" />
+    <rounded-rectangle id="306:1273" name="Rectangle 6289" x="347" y="510" width="130" height="100" />
+    <rounded-rectangle id="306:1274" name="Rectangle 6288" x="1696" y="910" width="130" height="100" />
+    <rounded-rectangle id="306:1275" name="Rectangle 6290" x="347" y="910" width="130" height="100" />
+    <rounded-rectangle id="306:1276" name="Rectangle 6283" x="620" y="812" width="130" height="100" />
+    <rounded-rectangle id="306:1277" name="Rectangle 6285" x="1396" y="819" width="130" height="100" />
+    <rounded-rectangle id="306:1278" name="Rectangle 6287" x="1696" y="710" width="130" height="100" />
+    <rounded-rectangle id="306:1279" name="Rectangle 6291" x="347" y="710" width="130" height="100" />
+    <rounded-rectangle id="306:1280" name="image 23" x="908" y="609" width="106" height="106" />
+    <rounded-rectangle id="306:1281" name="image 39" x="237" y="632" width="89" height="54" />
+    <rounded-rectangle id="306:1282" name="image 40" x="241" y="434" width="81" height="51" />
+    <rounded-rectangle id="306:1283" name="image 41" x="219" y="848" width="125" height="39" />
+    <rounded-rectangle id="306:1284" name="image 43" x="500" y="742" width="110" height="39" />
+    <rounded-rectangle id="306:1285" name="image 44" x="1281" y="552" width="100" height="34" />
+    <rounded-rectangle id="306:1286" name="image 45" x="1296" y="743" width="70" height="52" />
+    <rounded-rectangle id="306:1287" name="image 46" x="1587" y="436" width="87" height="49" />
+    <rounded-rectangle id="306:1288" name="image 47" x="1584" y="638" width="94" height="53" />
+    <rounded-rectangle id="306:1289" name="image 23" x="1591" y="822" width="79" height="76" />
+    <text id="306:1290" name="Connect WhatsApp with your team&#39;s existing stack" x="705" y="112" width="506" height="84" />
+    <text id="306:1291" name="Connect your tools, connect your teams. With over 100 apps already available in our directory, your team&#39;s favorite tools are just a click away." x="490" y="226" width="935" height="90" />
+    <rounded-rectangle id="306:1292" name="image 42" x="516" y="533" width="77" height="56" />
+  </frame>
+  <frame id="306:1293" name="pg 6" x="0" y="10596" width="1920" height="4023">
+    <ellipse id="306:1294" name="Ellipse 89" x="808" y="442" width="20" height="20" hidden="true" />
+    <rounded-rectangle id="306:1295" name="Rectangle 6292" x="120" y="146" width="408" height="408" />
+    <vector id="306:1296" name="Arrow 2" x="300" y="372" width="217.97778568992908" height="215.00002821125963" />
+    <rounded-rectangle id="306:1297" name="Rectangle 6296" x="120" y="146" width="408" height="408" />
+    <rounded-rectangle id="306:1298" name="Rectangle 6293" x="544" y="146" width="408" height="408" />
+    <rounded-rectangle id="306:1299" name="Rectangle 6294" x="968" y="146" width="408" height="408" />
+    <rounded-rectangle id="306:1300" name="Rectangle 6295" x="1392" y="146" width="408" height="408" />
+    <text id="306:1301" name="Live Chat" x="406" y="166" width="101" height="27" />
+    <frame id="306:1302" name="Group 1000003132" x="245" y="471" width="262" height="56">
+      <rounded-rectangle id="306:1303" name="Rectangle 6298" x="245" y="471" width="228" height="56" />
+      <text id="306:1304" name="Sure! I can help you with that using our new AI features." x="254" y="481" width="209" height="36" />
+      <ellipse id="306:1305" name="Ellipse 2956" x="479" y="499" width="28" height="28" />
+      <text id="306:1306" name="JC" x="486" y="507" width="14" height="12" />
+    </frame>
+    <frame id="306:1307" name="Group 1000003133" x="171" y="391" width="216" height="56">
+      <rounded-rectangle id="306:1308" name="Rectangle 6297" x="208" y="391" width="179" height="56" />
+      <ellipse id="306:1309" name="Ellipse 2955" x="171" y="419" width="28" height="28" />
+      <text id="306:1310" name="Hi, I need help with..." x="218" y="411" width="150" height="18" />
+      <text id="306:1311" name="KC" x="178" y="427" width="15" height="12" />
+    </frame>
+    <vector id="306:1312" name="Arrow 3" x="557" y="542" width="384.9777759221615" height="385.0000380894053" />
+    <vector id="306:1313" name="Arrow 4" x="1365" y="157" width="384.9777759221615" height="385.0000380894053" />
+    <text id="306:1314" name="4,291" x="571" y="294" width="275" height="110" />
+    <text id="306:1315" name="128k" x="1005" y="294" width="275" height="110" />
+    <text id="306:1316" name="Powerful features built for growth" x="462" y="715" width="995" height="73" />
+    <text id="306:1317" name="Messages Sent" x="1014" y="412" width="308" height="130" />
+    <rounded-rectangle id="306:1318" name="Rectangle 6299" x="1420" y="457" width="339" height="74" />
+    <rounded-rectangle id="306:1319" name="Rectangle 6301" x="695" y="917" width="530" height="939" />
+    <rounded-rectangle id="306:1320" name="Rectangle 6302" x="1270" y="917" width="530" height="939" />
+    <rounded-rectangle id="306:1321" name="Rectangle 6300" x="120" y="917" width="530" height="939" />
+    <text id="306:1322" name="One inbox for your entire team. Assign chats, add labels, and collaborate seamlessly." x="159" y="1595" width="453" height="228" />
+    <text id="306:1323" name="Automated Chatbots" x="1317" y="1450" width="329" height="146" />
+    <frame id="306:1324" name="Group 1000003134" x="708" y="972" width="503.7542724609375" height="492">
+      <vector id="306:1325" name="Ellipse 3088" x="719.7540864944458" y="1114.7303771972656" width="475.20819091796875" height="28.54607582092285" />
+      <vector id="306:1326" name="Ellipse 3089" x="714.716796875" y="1143.2764892578125" width="490.3208312988281" height="28.54607582092285" />
+      <vector id="306:1327" name="Ellipse 3090" x="709.6796875" y="1171.822265625" width="500.3959045410156" height="28.54607582092285" />
+      <vector id="306:1328" name="Ellipse 3091" x="707.9998779296875" y="1200.3681640625" width="503.7542724609375" height="36.941978454589844" />
+      <vector id="306:1329" name="Ellipse 3092" x="1161.37890625" y="1378.361328125" width="406.3617858886719" height="28.54607582092285" />
+      <vector id="306:1330" name="Ellipse 3093" x="756.6953125" y="1057.638671875" width="406.3617858886719" height="28.54607582092285" />
+      <vector id="306:1331" name="Ellipse 3094" x="1136.19140625" y="1406.908203125" width="352.62799072265625" height="28.54607582092285" />
+      <vector id="306:1332" name="Ellipse 3095" x="781.8828125" y="1029.091796875" width="352.62799072265625" height="28.54607582092285" />
+      <vector id="306:1333" name="Ellipse 3096" x="1104.287109375" y="1435.4541015625" width="288.8191223144531" height="28.54607582092285" />
+      <vector id="306:1334" name="Ellipse 3097" x="813.7890625" y="1000.5460815429688" width="288.8191223144531" height="28.54607582092285" />
+      <vector id="306:1335" name="Ellipse 3098" x="1050.552734375" y="1464" width="181.35153198242188" height="28.54607582092285" />
+      <vector id="306:1336" name="Ellipse 3099" x="867.521484375" y="972" width="181.35153198242188" height="28.54607582092285" />
+      <vector id="306:1337" name="Ellipse 3100" x="1198.3203125" y="1321.2696533203125" width="475.20819091796875" height="28.54607582092285" />
+      <vector id="306:1338" name="Ellipse 3101" x="1203.357421875" y="1292.7235107421875" width="490.3208312988281" height="28.54607582092285" />
+      <vector id="306:1339" name="Ellipse 3102" x="707.9998779296875" y="1264.177734375" width="500.3959045410156" height="28.54607582092285" />
+      <vector id="306:1340" name="Ellipse 3103" x="1181.529296875" y="1349.8154296875" width="444.9829406738281" height="28.54607582092285" />
+      <vector id="306:1341" name="Ellipse 3104" x="736.544921875" y="1086.1845703125" width="444.9829406738281" height="28.54607582092285" />
+    </frame>
+    <rounded-rectangle id="306:1342" name="Rectangle 6303" x="744" y="1172" width="432" height="592" />
+    <vector id="306:1343" name="Ellipse 3155" x="1270.19140625" y="1435" width="391.8075866699219" height="421.60382080078125" />
+    <frame id="306:1344" name="Group 1000003135" x="1286" y="950" width="376" height="357">
+      <vector id="306:1345" name="Ellipse 3088" x="1294.7733335494995" y="1053.566551208496" width="354.6933288574219" height="20.71331024169922" />
+      <vector id="306:1346" name="Ellipse 3089" x="1291.013671875" y="1074.2802734375" width="365.97332763671875" height="20.71331024169922" />
+      <vector id="306:1347" name="Ellipse 3090" x="1287.25390625" y="1094.9931640625" width="373.49334716796875" height="20.71331024169922" />
+      <vector id="306:1348" name="Ellipse 3091" x="1286" y="1115.7060546875" width="376" height="26.80545997619629" />
+      <vector id="306:1349" name="Ellipse 3092" x="1624.400390625" y="1244.8603515625" width="303.3066711425781" height="20.71331024169922" />
+      <vector id="306:1350" name="Ellipse 3093" x="1322.345703125" y="1012.1396484375" width="303.3066711425781" height="20.71331024169922" />
+      <vector id="306:1351" name="Ellipse 3094" x="1605.599609375" y="1265.5733642578125" width="263.20001220703125" height="20.71331024169922" />
+      <vector id="306:1352" name="Ellipse 3095" x="1341.1466674804688" y="991.4266204833984" width="263.20001220703125" height="20.71331024169922" />
+      <vector id="306:1353" name="Ellipse 3096" x="1581.787109375" y="1286.287109375" width="215.57333374023438" height="20.71331024169922" />
+      <vector id="306:1354" name="Ellipse 3097" x="1364.9609375" y="970.712890625" width="215.57333374023438" height="20.71331024169922" />
+      <vector id="306:1355" name="Ellipse 3098" x="1541.6796875" y="1307" width="135.36000061035156" height="20.71331024169922" />
+      <vector id="306:1356" name="Ellipse 3099" x="1405.06640625" y="950" width="135.36000061035156" height="20.71331024169922" />
+      <vector id="306:1357" name="Ellipse 3100" x="1651.97265625" y="1203.4334716796875" width="354.6933288574219" height="20.71331024169922" />
+      <vector id="306:1358" name="Ellipse 3101" x="1655.732421875" y="1182.7197265625" width="365.97332763671875" height="20.71331024169922" />
+      <vector id="306:1359" name="Ellipse 3102" x="1286" y="1162.006820678711" width="373.49334716796875" height="20.71331024169922" />
+      <vector id="306:1360" name="Ellipse 3103" x="1639.439453125" y="1224.146484375" width="332.1333312988281" height="20.71331024169922" />
+      <vector id="306:1361" name="Ellipse 3104" x="1307.306640625" y="1032.853515625" width="332.1333312988281" height="20.71331024169922" />
+    </frame>
+    <frame id="306:1362" name="Group 1000003136" x="197" y="1193" width="376" height="357">
+      <vector id="306:1363" name="Ellipse 3088" x="205.7733335494995" y="1296.566551208496" width="354.6933288574219" height="20.71331024169922" />
+      <vector id="306:1364" name="Ellipse 3089" x="202.013671875" y="1317.2802734375" width="365.97332763671875" height="20.71331024169922" />
+      <vector id="306:1365" name="Ellipse 3090" x="198.25390625" y="1337.9931640625" width="373.49334716796875" height="20.71331024169922" />
+      <vector id="306:1366" name="Ellipse 3091" x="197" y="1358.7060546875" width="376" height="26.80545997619629" />
+      <vector id="306:1367" name="Ellipse 3092" x="535.400390625" y="1487.8603515625" width="303.3066711425781" height="20.71331024169922" />
+      <vector id="306:1368" name="Ellipse 3093" x="233.345703125" y="1255.1396484375" width="303.3066711425781" height="20.71331024169922" />
+      <vector id="306:1369" name="Ellipse 3094" x="516.599609375" y="1508.5733642578125" width="263.20001220703125" height="20.71331024169922" />
+      <vector id="306:1370" name="Ellipse 3095" x="252.14666748046875" y="1234.4266204833984" width="263.20001220703125" height="20.71331024169922" />
+      <vector id="306:1371" name="Ellipse 3096" x="492.787109375" y="1529.287109375" width="215.57333374023438" height="20.71331024169922" />
+      <vector id="306:1372" name="Ellipse 3097" x="275.9609375" y="1213.712890625" width="215.57333374023438" height="20.71331024169922" />
+      <vector id="306:1373" name="Ellipse 3098" x="452.6796875" y="1550" width="135.36000061035156" height="20.71331024169922" />
+      <vector id="306:1374" name="Ellipse 3099" x="316.06640625" y="1193" width="135.36000061035156" height="20.71331024169922" />
+      <vector id="306:1375" name="Ellipse 3100" x="562.97265625" y="1446.4334716796875" width="354.6933288574219" height="20.71331024169922" />
+      <vector id="306:1376" name="Ellipse 3101" x="566.732421875" y="1425.7197265625" width="365.97332763671875" height="20.71331024169922" />
+      <vector id="306:1377" name="Ellipse 3102" x="197" y="1405.006820678711" width="373.49334716796875" height="20.71331024169922" />
+      <vector id="306:1378" name="Ellipse 3103" x="550.439453125" y="1467.146484375" width="332.1333312988281" height="20.71331024169922" />
+      <vector id="306:1379" name="Ellipse 3104" x="218.306640625" y="1275.853515625" width="332.1333312988281" height="20.71331024169922" />
+    </frame>
+    <vector id="306:1380" name="Ellipse 3156" x="1419.9453125" y="1125.892578125" width="381.10844410117716" height="451.7743361876346" />
+    <text-path id="306:1381" name="Team Inbox" x="160" y="1143" width="447" height="437" />
+    <text id="306:1382" name="Broadcast Campaign" x="1560" y="169" width="225" height="27" />
+    <text id="306:1383" name="+24%" x="1630" y="191" width="155" height="67" />
+    <text id="306:1384" name="Sent to 1,204 customers • 98% Open Rate" x="1436" y="469" width="269" height="48" />
+    <text id="306:1385" name="Broadcast &amp; Bulk" x="811" y="1250" width="314" height="146" />
+    <text id="306:1386" name="Send personalized campaigns to thousands of customers with just a few clicks." x="798" y="1447" width="339" height="210" />
+    <text id="306:1387" name="Build no-code chatbots to handle support queries and qualify leads 24/7." x="1317" y="1623" width="339" height="168" />
+    <text id="306:1388" name="Trusted by 10,000+ businesses worldwide" x="325" y="2080" width="1262" height="73" />
+    <text id="306:1389" name="What our customers say" x="747" y="2016" width="418" height="42" />
+    <text id="306:1390" name="From fast-growing startups to enterprise teams, businesses across e-commerce, education, healthcare, and SaaS rely on Avelo to automate WhatsApp marketing, sales, and support." x="382" y="2175" width="1148" height="126" />
+    <rounded-rectangle id="306:1391" name="Rectangle 6305" x="754" y="2431" width="408" height="408" />
+    <rounded-rectangle id="306:1392" name="Rectangle 6306" x="1392" y="2431" width="408" height="408" />
+    <text id="306:1393" name="96" x="760" y="2524" width="408" height="240" />
+    <text id="306:1394" name="%" x="941" y="2680" width="236" height="133" />
+    <ellipse id="306:1395" name="Ellipse 100" x="816" y="2375" width="68" height="426" />
+    <ellipse id="306:1396" name="Ellipse 3157" x="1141" y="2455" width="68" height="426" />
+    <frame id="306:1397" name="Group 1000003138" x="112.00123596191406" y="2420" width="435.1644287109375" height="419">
+      <rounded-rectangle id="306:1398" name="Rectangle 6307" x="118.66482734680176" y="2431" width="408" height="408" />
+      <vector id="306:1399" name="Rectangle 6308" x="526.6655426025391" y="2670" width="408" height="169" />
+      <vector id="306:1400" name="Rectangle 6309" x="322.66554260253906" y="2595.5" width="204" height="50.5" />
+      <vector id="306:1401" name="Rectangle 6311" x="528.9546051025391" y="2520.693359375" width="416.9534863407648" height="96.01944057427681" />
+      <vector id="306:1402" name="Rectangle 6310" x="380.16554260253906" y="2619" width="146.5" height="51" />
+      <vector id="306:1403" name="Rectangle 6312" x="337.66554260253906" y="2420" width="209.5" height="107" />
+      <rounded-rectangle id="306:1404" name="Rectangle 6322" x="118.66482734680176" y="2431" width="52" height="408" />
+      <rounded-rectangle id="306:1405" name="Rectangle 6323" x="156.66497039794922" y="2431" width="58" height="408" />
+      <rounded-rectangle id="306:1406" name="Rectangle 6324" x="194.66244506835938" y="2431" width="58" height="408" />
+      <rounded-rectangle id="306:1407" name="Rectangle 6325" x="232.66244506835938" y="2431" width="52" height="408" />
+      <rounded-rectangle id="306:1408" name="Rectangle 6326" x="270.66554260253906" y="2431" width="58" height="408" />
+      <rounded-rectangle id="306:1409" name="Rectangle 6327" x="308.66554260253906" y="2431" width="58" height="408" />
+      <rounded-rectangle id="306:1410" name="Rectangle 6328" x="346.66554260253906" y="2431" width="58" height="408" />
+      <rounded-rectangle id="306:1411" name="Rectangle 6329" x="384.66554260253906" y="2431" width="58" height="408" />
+      <rounded-rectangle id="306:1412" name="Rectangle 6330" x="422.66554260253906" y="2431" width="58" height="408" />
+      <rounded-rectangle id="306:1413" name="Rectangle 6331" x="474.66554260253906" y="2431" width="52" height="408" />
+    </frame>
+    <vector id="306:1414" name="Ellipse 3158" x="1392" y="2431" width="408" height="204" />
+    <vector id="306:1415" name="Ellipse 3162" x="1800" y="2839" width="408" height="204" />
+    <vector id="306:1416" name="Ellipse 3159" x="1392" y="2431" width="407.5466613769531" height="167.27999877929688" />
+    <vector id="306:1417" name="Ellipse 3163" x="1800" y="2839" width="407.5466613769531" height="167.27999877929688" />
+    <ellipse id="306:1418" name="Ellipse 3160" x="1546" y="2563" width="100" height="100" />
+    <vector id="306:1419" name="Ellipse 3161" x="1573" y="2635" width="45.546661376953125" height="18.694904327392578" />
+    <frame id="306:1420" name="Group 1000003139" x="1553" y="2581" width="88.15625" height="60">
+      <text id="306:1421" name="4.8" x="1553" y="2581" width="55" height="60" />
+      <star id="306:1422" name="Star 3" x="1607.25" y="2593" width="33.90625" height="35" />
+    </frame>
+    <rounded-rectangle id="306:1423" name="Rectangle 6332" x="1428" y="2711" width="335" height="72" />
+    <text id="306:1424" name="Based on 2,800+ verified reviews" x="1477" y="2717" width="237" height="60" />
+    <text id="306:1425" name="10,000+" x="141" y="2503" width="376" height="60" />
+    <text id="306:1426" name="Across 40+ countries" x="139" y="2743" width="176" height="40" />
+    <text id="306:1427" name="vs 18% average for email" x="787" y="2744" width="205" height="40" />
+    <text id="306:1428" name="Active Businesses" x="130" y="2599" width="394" height="240" />
+    <text id="306:1429" name="Open Rate" x="782" y="2693" width="255" height="60" />
+    <text id="306:1430" name="Average Rating" x="1484" y="2653" width="224" height="46" />
+    <rounded-rectangle id="306:1431" name="Rectangle 6333" x="71" y="2414" width="48" height="457" />
+    <rounded-rectangle id="306:1432" name="Rectangle 6335" x="1184" y="2923" width="457" height="84" />
+    <rounded-rectangle id="306:1433" name="Rectangle 6337" x="552" y="2923" width="457" height="84" />
+    <rounded-rectangle id="306:1434" name="Rectangle 6338" x="589" y="2849" width="165" height="457" />
+    <rounded-rectangle id="306:1435" name="Rectangle 6340" x="1162" y="2866" width="165" height="457" />
+    <rounded-rectangle id="306:1436" name="Rectangle 6339" x="729" y="2347" width="457" height="84" />
+    <rounded-rectangle id="306:1437" name="Rectangle 6334" x="527" y="2390" width="48" height="457" />
+    <rounded-rectangle id="306:1438" name="Rectangle 6336" x="551" y="2431" width="457" height="48" />
+    <rounded-rectangle id="306:1439" name="Rectangle 6341" x="116" y="2898" width="408" height="75" />
+    <rounded-rectangle id="306:1440" name="Rectangle 6342" x="754" y="2898" width="408" height="75" />
+    <rounded-rectangle id="306:1441" name="Rectangle 6343" x="1388" y="2898" width="408" height="75" />
+    <text id="306:1442" name="Read Customer Reviews" x="151" y="2906" width="297" height="60" />
+    <text id="306:1443" name="View Case Studies" x="820" y="2906" width="229" height="60" />
+    <text id="306:1444" name="Customer Stories" x="1463" y="2906" width="215" height="60" />
+    <vector id="306:1445" name="Arrow 5" x="460" y="2938" width="30" height="0" />
+    <vector id="306:1446" name="Arrow 6" x="1061" y="2938" width="30" height="0" />
+    <vector id="306:1447" name="Arrow 7" x="1690" y="2938" width="30" height="0" />
+    <rounded-rectangle id="306:1448" name="image 59" x="120" y="3072" width="1676" height="805" />
+    <ellipse id="311:2" name="Ellipse 3164" x="564" y="1768" width="55" height="55" />
+    <vector id="311:3" name="Arrow 8" x="580.6542358398438" y="1806.33203125" width="21.142938137054443" height="21.283239126205444" />
+  </frame>
+  <frame id="306:1531" name="Group 1000003140" x="120" y="14619" width="1680" height="847">
+    <rounded-rectangle id="306:1458" name="Rectangle 6345" x="120" y="14619" width="1680" height="847" />
+    <text id="306:1459" name="Grow Better with Avelo today" x="245" y="14825" width="610" height="341" />
+    <text id="306:1460" name="Solutions Sales Support Education Marketing E- commerce" x="968" y="14696" width="270" height="209" />
+    <text id="306:1461" name="Integrations Zapier Shopify HubSpot Piperdrive Zoho CRM Salesforce Google Sheets Woo Commerce" x="968" y="15005" width="270" height="290" />
+    <text id="306:1462" name="Company About Us Careers Branding Terms &amp; Privacy" x="1258" y="14696" width="270" height="186" />
+    <text id="306:1463" name="Free Tools WhatsApp Link Gen QR Code Gen Chat Button Gen ROI Calculator" x="1530" y="15005" width="270" height="179" />
+    <text id="306:1464" name="Partner Affoliate Program Become a Partner" x="1260" y="15235" width="270" height="119" />
+    <text id="306:1465" name="Customers Reviews Case Studies Customer Stories" x="1260" y="15005" width="216" height="209" />
+    <text id="306:1466" name="Resources Blog Webinars Mobile App Community Help Centre Developer Docs Ebooks &amp; Guides" x="1530" y="14696" width="208" height="309" />
+  </frame>
+</frame>
+IMPORTANT: The design was too large to fit into context with get_design_context. Instead you have received a sparse metadata response, you MUST call get_design_context on the IDs of the sublayers to get the full code. Split up the calls to ensure the sublayers do not also exceed the context limit.

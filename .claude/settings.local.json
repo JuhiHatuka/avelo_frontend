@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_figma_figma__get_design_context",
+      "mcp__plugin_figma_figma__get_screenshot",
+      "Bash(python -c \"import json; data=json.load\\(open\\(r'C:\\\\Users\\\\hp5cd\\\\.claude\\\\projects\\\\C--Users-hp5cd-Documents-avelo-app\\\\a5b35187-5deb-4f76-adca-8cca118cecc4\\\\tool-results\\\\mcp-plugin_figma_figma-get_design_context-1782374224312.txt'\\)\\); [print\\(item['text']\\) for item in data]\")",
+      "mcp__plugin_figma_figma__use_figma",
+      "PowerShell($content = Get-Content 'C:\\\\Users\\\\hp5cd\\\\Documents\\\\avelo-app\\\\avelo\\\\src\\\\components\\\\MarketingSection.tsx' -Raw; $content.Length; $content.Substring\\($content.Length - 2000\\))",
+      "PowerShell($content = Get-Content 'C:\\\\Users\\\\hp5cd\\\\Documents\\\\avelo-app\\\\avelo\\\\src\\\\components\\\\MarketingSection.tsx' -Raw; $content.Substring\\($content.Length - 500\\))",
+      "PowerShell($content = Get-Content 'C:\\\\Users\\\\hp5cd\\\\.claude\\\\projects\\\\C--Users-hp5cd-Documents-avelo-app\\\\bb253c7d-6142-4c0f-b196-6a9ae49655f7\\\\tool-results\\\\mcp-plugin_figma_figma-get_design_context-1782452973263.txt' -Raw; $content.Length; $content.Substring\\(0, 200\\))",
+      "PowerShell($json = Get-Content 'C:\\\\Users\\\\hp5cd\\\\.claude\\\\projects\\\\C--Users-hp5cd-Documents-avelo-app\\\\bb253c7d-6142-4c0f-b196-6a9ae49655f7\\\\tool-results\\\\toulu_01PaMoaMZsxifJRoVdtCaaES.json' -Raw | ConvertFrom-Json; $text = $json[0].text; $text.Substring\\($text.Length - 300\\))",
+      "PowerShell(Get-ChildItem 'C:\\\\Users\\\\hp5cd\\\\.claude\\\\projects\\\\C--Users-hp5cd-Documents-avelo-app\\\\bb253c7d-6142-4c0f-b196-6a9ae49655f7\\\\tool-results\\\\' | Where-Object { $_.Length -gt 100000 } | Select-Object Name)",
+      "PowerShell($json = Get-Content 'C:\\\\Users\\\\hp5cd\\\\.claude\\\\projects\\\\C--Users-hp5cd-Documents-avelo-app\\\\bb253c7d-6142-4c0f-b196-6a9ae49655f7\\\\tool-results\\\\toulu_01PaMoaMZsxifJRoVdtCaaES.json' -Raw | ConvertFrom-Json; $text = $json[0].text; \"Length: $\\($text.Length\\)\"; $text.Substring\\($text.Length - 300\\))",
+      "PowerShell(Get-Content 'C:\\\\Users\\\\hp5cd\\\\Documents\\\\avelo-app\\\\avelo\\\\src\\\\components\\\\MarketingSection.tsx' | Select-Object -First 55 | ForEach-Object { $_.Length })",
+      "PowerShell($bytes = [System.IO.File]::ReadAllBytes\\('C:\\\\Users\\\\hp5cd\\\\Documents\\\\avelo-app\\\\avelo\\\\src\\\\components\\\\MarketingSection.tsx'\\); \"File size: $\\($bytes.Length\\)\"; $bytes[0..3] | ForEach-Object { [Convert]::ToString\\($_, 16\\).PadLeft\\(2,'0'\\) })",
+      "PowerShell(\"Cache cleared\")",
+      "Bash(python3 -c ' *)",
+      "mcp__Claude_Preview__preview_start",
+      "mcp__plugin_figma_figma__get_metadata",
+      "Bash(cp \"C:\\\\Users\\\\hp5cd\\\\OneDrive\\\\Pictures\\\\green-tick-dashboard.PNG\" \"C:\\\\Users\\\\hp5cd\\\\Documents\\\\avelo-app\\\\avelo\\\\public\\\\product-images\\\\green-tick-dashboard.PNG\")",
+      "Bash(cp \"C:\\\\Users\\\\hp5cd\\\\OneDrive\\\\Pictures\\\\rich-media-messaging.PNG\" \"C:\\\\Users\\\\hp5cd\\\\Documents\\\\avelo-app\\\\avelo\\\\public\\\\product-images\\\\rich-media-messaging.PNG\")",
+      "Bash(cp \"C:\\\\Users\\\\hp5cd\\\\OneDrive\\\\Pictures\\\\official-vs-unofficial.PNG\" \"C:\\\\Users\\\\hp5cd\\\\Documents\\\\avelo-app\\\\avelo\\\\public\\\\product-images\\\\official-vs-unofficial.PNG\")",
+      "Bash(cp \"C:\\\\Users\\\\hp5cd\\\\OneDrive\\\\Pictures\\\\use-cases-dashboard.PNG\" \"C:\\\\Users\\\\hp5cd\\\\Documents\\\\avelo-app\\\\avelo\\\\public\\\\product-images\\\\use-cases-dashboard.PNG\")",
+      "Bash(powershell -Command \"Get-ChildItem 'C:\\\\Users\\\\hp5cd\\\\OneDrive\\\\Pictures' -Filter '*.png' -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 10 Name, LastWriteTime; Get-ChildItem 'C:\\\\Users\\\\hp5cd\\\\Downloads' -Filter '*.png' -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 5 Name, LastWriteTime\")",
+      "Bash(powershell -Command \"Get-ChildItem 'C:\\\\Users\\\\hp5cd\\\\Downloads' | Sort-Object LastWriteTime -Descending | Select-Object -First 10 Name, LastWriteTime, Length\")",
+      "Bash(python -c ' *)",
+      "Bash(grep -o 'localhost:3845/assets/[^\"\\\\\\\\]*' \"C:\\\\Users\\\\hp5cd\\\\.claude\\\\projects\\\\C--Users-hp5cd-Documents-avelo-app\\\\ad115c8b-f7a7-4848-956b-5c948fea026f.jsonl\")",
+      "Bash(grep -o 'data-name=\\\\\\\\\"pg 2[89]\\\\|data-name=\\\\\\\\\"pg 3[012]' \"C:\\\\Users\\\\hp5cd\\\\.claude\\\\projects\\\\C--Users-hp5cd-Documents-avelo-app\\\\ad115c8b-f7a7-4848-956b-5c948fea026f.jsonl\")",
+      "Bash(grep -o 'data-node-id=\\\\\\\\\"[0-9]*:[0-9]*\\\\\\\\\" data-name=\\\\\\\\\"pg 2[89]' \"C:\\\\Users\\\\hp5cd\\\\.claude\\\\projects\\\\C--Users-hp5cd-Documents-avelo-app\\\\ad115c8b-f7a7-4848-956b-5c948fea026f.jsonl\")",
+      "Bash(grep -o 'data-node-id=\\\\\\\\\"[0-9]*:[0-9]*\\\\\\\\\" data-name=\\\\\\\\\"pg 3[012]' \"C:\\\\Users\\\\hp5cd\\\\.claude\\\\projects\\\\C--Users-hp5cd-Documents-avelo-app\\\\ad115c8b-f7a7-4848-956b-5c948fea026f.jsonl\")"
+    ]
+  }
+}
