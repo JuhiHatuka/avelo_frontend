@@ -1,8 +1,8 @@
-const imgImage9 = "https://www.figma.com/api/mcp/asset/15e21f8f-0c12-4569-bf2f-24d256289949";
-const imgImage10 = "https://www.figma.com/api/mcp/asset/93457128-c2f4-473c-8076-50c956421549";
-const imgImage11 = "https://www.figma.com/api/mcp/asset/8f244611-29fc-431b-bfb2-f56bfdb8dc53";
-const imgImage12 = "https://www.figma.com/api/mcp/asset/8631b604-8454-492d-b913-923b6d8e0f63";
-const imgImage7 = "https://www.figma.com/api/mcp/asset/7d961e44-22aa-46d6-b844-d91ae6c593ce";
+const imgImage9 = "/figma-assets/HeroSection/Image9.png";
+const imgImage10 = "/figma-assets/HeroSection/Image10.png";
+const imgImage11 = "/figma-assets/HeroSection/Image11.png";
+const imgImage12 = "/figma-assets/HeroSection/Image12.png";
+const imgImage7 = "/figma-assets/HeroSection/Image7.png";
 
 export default function HeroSection() {
   return (
@@ -79,19 +79,19 @@ export default function HeroSection() {
           {[0, 1].map((set) => (
             <div key={set} style={{ display: 'flex', alignItems: 'flex-end', flexShrink: 0 }}>
               <div style={{ position: 'relative', width: '203px', height: '54px', overflow: 'hidden', flexShrink: 0, marginRight: '100px' }}>
-                <img alt="IndGo" style={{ position: 'absolute', height: '405.8%', left: '-4.23%', maxWidth: 'none', top: '-157.97%', width: '107.69%' }} src={imgImage9} />
+                <img alt="IndGo" style={{ position: 'absolute', height: '100%', left: 0, maxWidth: 'none', top: 0, width: '100%' }} src={imgImage9} />
               </div>
               <div style={{ position: 'relative', width: '141px', height: '54px', overflow: 'hidden', flexShrink: 0, marginRight: '124px' }}>
-                <img alt="Adani" style={{ position: 'absolute', height: '211.86%', left: '-17.22%', maxWidth: 'none', top: '-56.65%', width: '133.33%' }} src={imgImage10} />
+                <img alt="Adani" style={{ position: 'absolute', height: '100%', left: 0, maxWidth: 'none', top: 0, width: '100%' }} src={imgImage10} />
               </div>
               <div style={{ position: 'relative', width: '185px', height: '57px', overflow: 'hidden', flexShrink: 0, marginRight: '150px' }}>
-                <img alt="Vivo" style={{ position: 'absolute', height: '182.39%', left: '0', maxWidth: 'none', top: '-40.26%', width: '99.87%' }} src={imgImage11} />
+                <img alt="Vivo" style={{ position: 'absolute', height: '100%', left: 0, maxWidth: 'none', top: 0, width: '100%' }} src={imgImage11} />
               </div>
               <div style={{ position: 'relative', width: '130px', height: '66px', overflow: 'hidden', flexShrink: 0, marginRight: '225px' }}>
-                <img alt="Shiv" style={{ position: 'absolute', height: '195.12%', left: '0', maxWidth: 'none', top: '-48.17%', width: '100%' }} src={imgImage12} />
+                <img alt="Shiv" style={{ position: 'absolute', height: '100%', left: 0, maxWidth: 'none', top: 0, width: '100%' }} src={imgImage12} />
               </div>
               <div style={{ position: 'relative', width: '74px', height: '75px', overflow: 'hidden', flexShrink: 0, marginRight: '100px' }}>
-                <img alt="" style={{ position: 'absolute', height: '133.15%', left: '-154.24%', maxWidth: 'none', top: '-17.06%', width: '271.19%' }} src={imgImage7} />
+                <img alt="" style={{ position: 'absolute', height: '100%', left: 0, maxWidth: 'none', top: 0, width: '100%' }} src={imgImage7} />
               </div>
             </div>
           ))}

@@ -1,9 +1,9 @@
-const imgGroup3 = "https://www.figma.com/api/mcp/asset/fc4d177e-9951-4d5d-bae0-e71d8295fa26";
-const imgGroup5 = "https://www.figma.com/api/mcp/asset/4cc9161d-e1c9-4fa5-a53b-b913e08b56aa";
-const imgEllipse92 = "https://www.figma.com/api/mcp/asset/1f66ceb2-59c2-485f-bb0e-54d9dc86358a";
-const imgEllipse90 = "https://www.figma.com/api/mcp/asset/d620c2c0-4705-4245-bf37-4241b7ec35e4";
-const imgGroup9 = "https://www.figma.com/api/mcp/asset/5a2755cd-34c2-4463-8e92-77940e30a7ac";
-const imgStar1 = "https://www.figma.com/api/mcp/asset/88b286d6-b394-45f2-bcfe-f4dfda55db19";
+const imgGroup3 = "/figma-assets/AISection/Group3.png";
+const imgGroup5 = "/figma-assets/AISection/Group5.png";
+const imgEllipse92 = "/figma-assets/AISection/Ellipse92.png";
+const imgEllipse90 = "/figma-assets/AISection/Ellipse90.png";
+const imgGroup9 = "/figma-assets/AISection/Group9.png";
+const imgStar1 = "/figma-assets/AISection/Star1.png";
 
 export default function AISection() {
   return (
@@ -25,8 +25,8 @@ export default function AISection() {
       <div className="absolute flex h-[103.246px] items-center justify-center left-[-56px] top-[1071px] w-[176.159px]">
         <div className="flex-none rotate-[119.68deg]">
           <div className="h-[200px] relative w-[4.847px]">
-            <div className="absolute inset-[-153%_-6396.34%_-157%_-6396.34%]">
-              <img alt="" className="block max-w-none size-full" src={imgEllipse92} />
+            <div className="absolute inset-0 overflow-visible flex items-center justify-center">
+              <img alt="" className="max-w-none object-contain" style={{ width: '100%', height: '100%' }} src={imgEllipse92} />
             </div>
           </div>
         </div>
@@ -35,8 +35,8 @@ export default function AISection() {
         Let our advanced AI handle the repetitive work for you. By automating routine inquiries and lead qualification, your teams are free to focus on driving meaningful, high-value conversations that build lasting relationships and accelerate revenue growth.
       </p>
       <div className="absolute h-[200px] left-0 top-[468px] w-[10px]">
-        <div className="absolute inset-[-153%_-3100%_-157%_-3100%]">
-          <img alt="" className="block max-w-none size-full" src={imgEllipse90} />
+        <div className="absolute inset-0 overflow-visible flex items-center justify-center">
+          <img alt="" className="max-w-none object-contain" style={{ width: '100%', height: '100%' }} src={imgEllipse90} />
         </div>
       </div>
       {/* AI Support Agent card */}

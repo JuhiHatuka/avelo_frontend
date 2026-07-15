@@ -1,9 +1,10 @@
 'use client';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { useState, useRef, useEffect } from 'react';
 import gsap from 'gsap';
 
-const imgLogo = "https://www.figma.com/api/mcp/asset/15826f3b-8069-4172-a6a9-5f672e2051bc";
+const imgLogo = "/figma-assets/Navbar/Logo.png";
 
 const PRODUCT_ITEMS = [
   { label: 'WhatsApp + Meta AI',                  href: '/product' },
@@ -31,6 +32,17 @@ const FEATURES_ITEMS = [
   { label: 'WhatsApp Interactive Surveys',            href: '/features/page-5' },
   { label: 'WhatsApp Catalog',                       href: '/features/page-6' },
 ];
+
+const RESOURCES_ITEMS = [
+  { label: 'WhatsApp Chat Button Generator', href: '/resources/whatsapp-button-generator' },
+  { label: 'Free WhatsApp Link Generator',   href: '/resources/whatsapp-link-generator' },
+];
+
+const BLOG_ITEMS = [
+  { label: 'Insights & Updates',      href: '/blog' },
+  { label: 'In-Depth Case Studies',   href: '/blog/case-studies' },
+];
+
 
 const NAV_BTN: React.CSSProperties = {
   fontFamily: 'Inter, sans-serif',
@@ -99,6 +111,7 @@ function NavBtn({ style, children, onClick, ...rest }: NavBtnProps) {
 }
 
 export default function Navbar() {
+  const router = useRouter();
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef  = useRef<HTMLDivElement>(null);
   const arrowRef     = useRef<SVGSVGElement>(null);
@@ -119,6 +132,20 @@ export default function Navbar() {
   const intItemsRef    = useRef<(HTMLAnchorElement | null)[]>([]);
   const intCloseTimer  = useRef<ReturnType<typeof setTimeout> | null>(null);
   const isIntOpenRef   = useRef(false);
+
+  const [isResOpen, setIsResOpen] = useState(false);
+  const resDropdownRef = useRef<HTMLDivElement>(null);
+  const resArrowRef    = useRef<SVGSVGElement>(null);
+  const resItemsRef    = useRef<(HTMLAnchorElement | null)[]>([]);
+  const resCloseTimer  = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const isResOpenRef   = useRef(false);
+
+  const [isBlogOpen, setIsBlogOpen] = useState(false);
+  const blogDropdownRef = useRef<HTMLDivElement>(null);
+  const blogArrowRef    = useRef<SVGSVGElement>(null);
+  const blogItemsRef    = useRef<(HTMLAnchorElement | null)[]>([]);
+  const blogCloseTimer  = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const isBlogOpenRef   = useRef(false);
 
   // ── Product open ─────────────────────────────────────────────────
   const openMenu = () => {
@@ -192,6 +219,54 @@ export default function Navbar() {
     }, 120);
   };
 
+  // ── Resources open ───────────────────────────────────────────────
+  const openResMenu = () => {
+    if (resCloseTimer.current) clearTimeout(resCloseTimer.current);
+    if (isResOpenRef.current) return;
+    isResOpenRef.current = true;
+    setIsResOpen(true);
+  };
+
+  // ── Resources close ──────────────────────────────────────────────
+  const scheduleResClose = () => {
+    resCloseTimer.current = setTimeout(() => {
+      if (!resDropdownRef.current) { isResOpenRef.current = false; setIsResOpen(false); return; }
+      gsap.to(resDropdownRef.current, {
+        y: -10,
+        duration: 0.2,
+        ease: 'power2.in',
+        onComplete: () => { isResOpenRef.current = false; setIsResOpen(false); },
+      });
+      if (resArrowRef.current) {
+        gsap.to(resArrowRef.current, { rotation: 0, duration: 0.2, ease: 'power2.in', transformOrigin: '50% 50%' });
+      }
+    }, 120);
+  };
+
+  // ── Blog open ────────────────────────────────────────────────────
+  const openBlogMenu = () => {
+    if (blogCloseTimer.current) clearTimeout(blogCloseTimer.current);
+    if (isBlogOpenRef.current) return;
+    isBlogOpenRef.current = true;
+    setIsBlogOpen(true);
+  };
+
+  // ── Blog close ───────────────────────────────────────────────────
+  const scheduleBlogClose = () => {
+    blogCloseTimer.current = setTimeout(() => {
+      if (!blogDropdownRef.current) { isBlogOpenRef.current = false; setIsBlogOpen(false); return; }
+      gsap.to(blogDropdownRef.current, {
+        y: -10,
+        duration: 0.2,
+        ease: 'power2.in',
+        onComplete: () => { isBlogOpenRef.current = false; setIsBlogOpen(false); },
+      });
+      if (blogArrowRef.current) {
+        gsap.to(blogArrowRef.current, { rotation: 0, duration: 0.2, ease: 'power2.in', transformOrigin: '50% 50%' });
+      }
+    }, 120);
+  };
+
   // ── animate in when Product dropdown appears ─────────────────────
   useEffect(() => {
     if (!isOpen) return;
@@ -225,6 +300,28 @@ export default function Navbar() {
     if (items.length) gsap.fromTo(items, { y: -5 }, { y: 0, duration: 0.2, stagger: 0.05, ease: 'power2.out' });
   }, [isFeatOpen]);
 
+  // ── animate in when Resources dropdown appears ───────────────────
+  useEffect(() => {
+    if (!isResOpen) return;
+    const dropdown = resDropdownRef.current;
+    const arrow    = resArrowRef.current;
+    if (dropdown) gsap.fromTo(dropdown, { y: -10 }, { y: 0, duration: 0.25, ease: 'power2.out' });
+    if (arrow)    gsap.to(arrow, { rotation: 180, duration: 0.25, ease: 'power2.out', transformOrigin: '50% 50%' });
+    const items = resItemsRef.current.filter(Boolean) as HTMLAnchorElement[];
+    if (items.length) gsap.fromTo(items, { y: -5 }, { y: 0, duration: 0.2, stagger: 0.05, ease: 'power2.out' });
+  }, [isResOpen]);
+
+  // ── animate in when Blog dropdown appears ─────────────────────────
+  useEffect(() => {
+    if (!isBlogOpen) return;
+    const dropdown = blogDropdownRef.current;
+    const arrow    = blogArrowRef.current;
+    if (dropdown) gsap.fromTo(dropdown, { y: -10 }, { y: 0, duration: 0.25, ease: 'power2.out' });
+    if (arrow)    gsap.to(arrow, { rotation: 180, duration: 0.25, ease: 'power2.out', transformOrigin: '50% 50%' });
+    const items = blogItemsRef.current.filter(Boolean) as HTMLAnchorElement[];
+    if (items.length) gsap.fromTo(items, { y: -5 }, { y: 0, duration: 0.2, stagger: 0.05, ease: 'power2.out' });
+  }, [isBlogOpen]);
+
   return (
     <div
       id="navbar"
@@ -245,7 +342,7 @@ export default function Navbar() {
         <Link href="/" style={{ display: 'block', width: '100%', height: '100%' }}>
           <img
             alt="Avelo"
-            style={{ position: 'absolute', height: '100%', left: '-16.87%', maxWidth: 'none', top: 0, width: '127.5%' }}
+            style={{ position: 'absolute', height: '100%', left: 0, maxWidth: 'none', top: 0, width: '100%' }}
             src={imgLogo}
           />
         </Link>
@@ -485,10 +582,163 @@ export default function Navbar() {
         )}
       </div>
 
-      {/* ── Other nav items ──────────────────────────────────────────── */}
-      <NavBtn style={{ position: 'absolute', left: '978px',  top: '46px' }}>Resources</NavBtn>
-      <NavBtn style={{ position: 'absolute', left: '1124px', top: '46px' }}>Blog</NavBtn>
-      <NavBtn style={{ position: 'absolute', left: '1212px', top: '46px' }}>Pricing</NavBtn>
+      {/* ── Resources dropdown ──────────────────────────────────────── */}
+      <div
+        style={{ position: 'absolute', left: '978px', top: '46px' }}
+        onMouseEnter={openResMenu}
+        onMouseLeave={scheduleResClose}
+      >
+        <NavBtn
+          aria-haspopup="true"
+          aria-expanded={isResOpen}
+          onClick={() => (isResOpen ? scheduleResClose() : openResMenu())}
+          style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '4px 0' }}
+        >
+          Resources
+          <svg
+            ref={resArrowRef}
+            width="10"
+            height="6"
+            viewBox="0 0 10 6"
+            fill="none"
+            style={{ flexShrink: 0, marginTop: '1px' }}
+          >
+            <path d="M1 1l4 4 4-4" stroke="#0f0f0d" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </NavBtn>
+
+        {isResOpen && (
+          <div
+            ref={resDropdownRef}
+            role="menu"
+            onMouseEnter={() => { if (resCloseTimer.current) clearTimeout(resCloseTimer.current); }}
+            onMouseLeave={scheduleResClose}
+            style={{
+              position: 'absolute',
+              top: '40px',
+              left: '0',
+              backgroundColor: '#ffffff',
+              boxShadow: '0px 8px 32px rgba(0,0,0,0.12)',
+              borderRadius: '12px',
+              padding: '8px 0',
+              minWidth: '400px',
+              zIndex: 10000,
+              border: '1px solid rgba(0,0,0,0.06)',
+              overflow: 'hidden',
+            }}
+          >
+            {RESOURCES_ITEMS.map((item, idx) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                role="menuitem"
+                ref={(el) => { resItemsRef.current[idx] = el; }}
+                style={{
+                  display: 'block',
+                  padding: '13px 24px',
+                  fontFamily: 'Inter, sans-serif',
+                  fontWeight: 400,
+                  fontSize: '20px',
+                  lineHeight: '24px',
+                  color: '#0f0f0d',
+                  whiteSpace: 'nowrap',
+                  textDecoration: 'none',
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = '#f5f5f5';
+                  gsap.to(e.currentTarget, { x: 4, duration: 0.15, ease: 'power2.out' });
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = 'transparent';
+                  gsap.to(e.currentTarget, { x: 0, duration: 0.15, ease: 'power2.in' });
+                }}
+              >
+                {item.label}
+              </Link>
+            ))}
+          </div>
+        )}
+      </div>
+
+      {/* ── Blog dropdown ────────────────────────────────────────────── */}
+      <div
+        style={{ position: 'absolute', left: '1124px', top: '46px' }}
+        onMouseEnter={openBlogMenu}
+        onMouseLeave={scheduleBlogClose}
+      >
+        <NavBtn
+          aria-haspopup="true"
+          aria-expanded={isBlogOpen}
+          onClick={() => (isBlogOpen ? scheduleBlogClose() : openBlogMenu())}
+          style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '4px 0' }}
+        >
+          Blog
+          <svg
+            ref={blogArrowRef}
+            width="10"
+            height="6"
+            viewBox="0 0 10 6"
+            fill="none"
+            style={{ flexShrink: 0, marginTop: '1px' }}
+          >
+            <path d="M1 1l4 4 4-4" stroke="#0f0f0d" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </NavBtn>
+
+        {isBlogOpen && (
+          <div
+            ref={blogDropdownRef}
+            role="menu"
+            onMouseEnter={() => { if (blogCloseTimer.current) clearTimeout(blogCloseTimer.current); }}
+            onMouseLeave={scheduleBlogClose}
+            style={{
+              position: 'absolute',
+              top: '40px',
+              left: '0',
+              backgroundColor: '#ffffff',
+              boxShadow: '0px 8px 32px rgba(0,0,0,0.12)',
+              borderRadius: '12px',
+              padding: '8px 0',
+              minWidth: '400px',
+              zIndex: 10000,
+              border: '1px solid rgba(0,0,0,0.06)',
+              overflow: 'hidden',
+            }}
+          >
+            {BLOG_ITEMS.map((item, idx) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                role="menuitem"
+                ref={(el) => { blogItemsRef.current[idx] = el; }}
+                style={{
+                  display: 'block',
+                  padding: '13px 24px',
+                  fontFamily: 'Inter, sans-serif',
+                  fontWeight: 400,
+                  fontSize: '20px',
+                  lineHeight: '24px',
+                  color: '#0f0f0d',
+                  whiteSpace: 'nowrap',
+                  textDecoration: 'none',
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = '#f5f5f5';
+                  gsap.to(e.currentTarget, { x: 4, duration: 0.15, ease: 'power2.out' });
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = 'transparent';
+                  gsap.to(e.currentTarget, { x: 0, duration: 0.15, ease: 'power2.in' });
+                }}
+              >
+                {item.label}
+              </Link>
+            ))}
+          </div>
+        )}
+      </div>
+
+      <NavBtn style={{ position: 'absolute', left: '1212px', top: '46px' }} onClick={() => router.push('/pricing')}>Pricing</NavBtn>
 
       {/* Language selector */}
       <div style={{ position: 'absolute', left: '1656px', top: '51px', display: 'flex', alignItems: 'center', gap: '4px' }}>

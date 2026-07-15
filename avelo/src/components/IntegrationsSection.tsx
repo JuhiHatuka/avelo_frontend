@@ -1,18 +1,18 @@
-﻿const imgImage23 = "https://www.figma.com/api/mcp/asset/197b346c-427b-40f5-a64c-7880b7c94aa6";
-const imgImage39 = "https://www.figma.com/api/mcp/asset/e1ed4a0c-3718-49ba-b5c2-41d2d8d93bdd";
-const imgImage40 = "https://www.figma.com/api/mcp/asset/fa547bc7-356f-4c07-bff3-6485f4b71a9e";
-const imgImage41 = "https://www.figma.com/api/mcp/asset/a06fd6a7-fd4e-4d24-91dc-cd82f6d5ed29";
-const imgImage43 = "https://www.figma.com/api/mcp/asset/cf00c349-e805-4a77-bf3f-74af9e9d3312";
-const imgImage44 = "https://www.figma.com/api/mcp/asset/8551876b-3b21-4a9f-80be-b058c17fffd6";
-const imgImage45 = "https://www.figma.com/api/mcp/asset/244924bf-fec6-477a-bec7-ca89e3c10104";
-const imgImage46 = "https://www.figma.com/api/mcp/asset/f0c52e5d-cb12-488a-b789-74c82f524f03";
-const imgImage47 = "https://www.figma.com/api/mcp/asset/11ee867b-32dc-4b1c-9a0f-9a06e9a76e46";
-const imgImage24 = "https://www.figma.com/api/mcp/asset/3aa5d23a-034b-4e44-a62e-f48a42d46700";
-const imgImage42 = "https://www.figma.com/api/mcp/asset/a4aa7826-ded6-435f-b15a-6f6cfaf8947f";
-const imgPolygon5 = "https://www.figma.com/api/mcp/asset/a642e58b-35a5-466f-9a46-a71b054d9d5f";
-const imgPolygon3 = "https://www.figma.com/api/mcp/asset/3ab89ffa-4fa2-4cf1-a1c5-341a9ff694b8";
-const imgPolygon2 = "https://www.figma.com/api/mcp/asset/b6f2a802-ae74-467e-9a4b-039560bebb98";
-const imgPolygon7 = "https://www.figma.com/api/mcp/asset/88ff3b88-29d3-4121-9d83-136a1425a5de";
+﻿const imgImage23 = "/figma-assets/IntegrationsSection/Image23.png";
+const imgImage39 = "/figma-assets/IntegrationsSection/Image39.png";
+const imgImage40 = "/figma-assets/IntegrationsSection/Image40.png";
+const imgImage41 = "/figma-assets/IntegrationsSection/Image41.png";
+const imgImage43 = "/figma-assets/IntegrationsSection/Image43.png";
+const imgImage44 = "/figma-assets/IntegrationsSection/Image44.png";
+const imgImage45 = "/figma-assets/IntegrationsSection/Image45.png";
+const imgImage46 = "/figma-assets/IntegrationsSection/Image46.png";
+const imgImage47 = "/figma-assets/IntegrationsSection/Image47.png";
+const imgImage24 = "/figma-assets/IntegrationsSection/Image24.png";
+const imgImage42 = "/figma-assets/IntegrationsSection/Image42.png";
+const imgPolygon5 = "/figma-assets/IntegrationsSection/Polygon5.svg";
+const imgPolygon3 = "/figma-assets/IntegrationsSection/Polygon3.svg";
+const imgPolygon2 = "/figma-assets/IntegrationsSection/Polygon2.svg";
+const imgPolygon7 = "/figma-assets/IntegrationsSection/Polygon7.svg";
 
 export default function IntegrationsSection() {
   return (
